@@ -1,0 +1,213 @@
+# Getting started
+
+Install ActOne, open your first project, and learn the main ways to find commands. Start with the [first project walkthrough](First-Project) if you want a complete example.
+
+- [Linux Installation and Updates](#linux-installation)
+- [Welcome Screen](#welcome-screen)
+- [Creating a New Project](#new-project)
+- [Project Landing Pad](#landing-pad)
+- [Opening Projects](#open-file)
+- [Recent Files](#recent-files)
+- [Command Palette](#command-palette)
+- [Importing Screenplays](#script-import)
+- [Interactive Tutorial](#interactive-tutorial)
+- [Command Line Interface (CLI)](#cli-commands)
+- [Quick Guide (F1)](#quick-guide)
+
+<a name="linux-installation"></a>
+
+## Linux Installation and Updates
+
+ActOne provides a Flatpak repository for Linux. Install from it with:
+
+```bash
+flatpak install --user https://flatpak.iyal.ink/actone.flatpakref
+```
+
+Accept the repository and runtime prompts to complete installation. Updates are then available through a software manager that supports Flatpak, or with:
+
+```bash
+flatpak update --user ink.iyal.actone
+```
+
+If you previously installed a standalone Flatpak download, it may still use its original update source. Installing from the repository link may ask you to replace or switch the existing installation. Back up your screenplay files before changing installations.
+
+See also [Command Line Interface (CLI)](#cli-commands).
+
+<a name="welcome-screen"></a>
+
+## Welcome Screen
+
+When you launch ActOne with no files open, the Welcome screen appears. From here you can:
+
+- **New Project** — Create a new project.
+- **Open Project** — Browse for an existing `.actone` project file (or legacy `.fountain` / `.txt` file) via the file dialog.
+- **Templates** — Import a screenplay structure template (Three-Act, Save the Cat, Hero's Journey, etc.).
+- **Tutorials** open guided lessons for using the workspace and writing in Fountain.
+- **Recent Projects** — Quick-open recently used projects (up to 10 displayed). Click the X to remove from the list. Stored for quick access (up to 10 entries).
+
+**Footer actions:**
+- **Wiki** opens the desktop manual in your browser.
+- **Discord** — Opens the ActOne Discord invite in your default browser.
+- **Quick Settings** (gear icon) — Open the settings sidebar to switch themes, adjust zoom, and more.
+- **App version** — Current build number.
+
+The Welcome screen also displays an inspiring rotating writing quote from famous screenwriters, and alerts you when a new update is available.
+
+See also [Creating a New Project](#new-project) · [Opening Projects](#open-file) · [Recent Files](#recent-files).
+
+<a name="new-project"></a>
+
+## Creating a New Project
+
+Press <kbd>Ctrl+N</kbd> or open the Command Palette (<kbd>Ctrl+K</kbd>) and choose "New Project" to create a new untitled project tab. Each project is saved as an `.actone` project file, which can contain multiple screenplay drafts and revisions in the Scripts pane. When a new project is created with no scripts, the Landing Pad allows you to create your first script with a single click.
+
+See also [Welcome Screen](#welcome-screen) · [Project Landing Pad](#landing-pad) · [Opening Projects](#open-file) · [File Tabs](Projects-and-Backup#file-tabs).
+
+<a name="landing-pad"></a>
+
+## Project Landing Pad
+
+When you create a new project with no documents, or delete all existing documents from a project, ActOne displays the **Project Workspace** landing pad:
+
+- **New Screenplay (`.fountain`)**: Create and initialize an industry-standard screenplay with automatic pagination and formatting.
+- **New Prose Document (`.md`)**: Create a Markdown document for treatments, story beat sheets, character bibles, and notes.
+- **New Canvas File** opens a board for sketches, reference images, and diagrams.
+- **Import or Structure Template**: Import existing files (`.fountain`, `.pdf`, `.fdx`, `.fadein`, `.md`) or start with a Three-Act, Hero's Journey, or Save the Cat structure template.
+- **Sidebar Integration**: The sidebar automatically switches to the **Project & Scripts** pane where you can organize, reorder, or rename all documents in your project.
+
+See also [Creating a New Project](#new-project) · [Scripts Manager (Multi-Document Projects)](Projects-and-Backup#scripts-manager) · [Welcome Screen](#welcome-screen).
+
+<a name="open-file"></a>
+
+## Opening Projects
+
+Press <kbd>Ctrl+O</kbd> or use the Command Palette (<kbd>Ctrl+K</kbd>) → "Open Project…" to open an `.actone` project (or `.fountain` / `.txt` file) via the native file dialog.
+
+Existing project paths retain their original filename and extension case. Linux filenames differing only by case identify separate projects. Flatpak may ask you to select the project folder to grant access for reliable saving and snapshots. Canceling leaves the project unchanged.
+
+When launched from the command line on Linux, ActOne accepts file paths as arguments (see the **Command Line Interface (CLI)** article for complete details). The app also listens for OS-level file-open events (e.g., double-clicking a .actone or .fountain file).
+
+Importing other screenplay formats is separate from opening an existing project. Use **Import Screenplay...** for <code>.pdf</code>, <code>.fdx</code>, <code>.fadein</code>, <code>.fountain</code>, or <code>.txt</code> files. ActOne converts the selected screenplay file into an ActOne <code>.actone</code> project.
+
+See also [Welcome Screen](#welcome-screen) · [Creating a New Project](#new-project) · [File Tabs](Projects-and-Backup#file-tabs) · [Recent Files](#recent-files) · [Command Line Interface (CLI)](#cli-commands).
+
+<a name="recent-files"></a>
+
+## Recent Files
+
+The Welcome screen shows your most recently opened files (up to 10) as clickable chips. Click one to re-open it. Hover and click the X to remove an entry from the list. Recent files are remembered across sessions (up to 10 entries), and files that have been moved or deleted are automatically cleaned up on launch.
+
+When you reopen a saved project, ActOne returns to the document you last used, including prose documents, and restores its cursor, selection, and scroll position. Each document keeps its own position, even after working on other projects or restarting the app. This memory stays in local app storage on this computer; it is never added to the .actone bundle and does not mark your project as edited. Moving or renaming a project outside ActOne gives it a new location, so its previous position is not restored.
+
+See also [Opening Projects](#open-file) · [Welcome Screen](#welcome-screen).
+
+<a name="command-palette"></a>
+
+## Command Palette
+
+Press <kbd>Ctrl+K</kbd> to open the Command Palette. Type to filter commands across six categories:
+
+**File:** New Project, Open Project, **Open Recent Projects**, Import Screenplay, Save Project, Save Project As, Close Active Project, Export.
+
+**Edit:** Undo, Redo, Cut, Copy, Paste, **Copy Current Scene**, Find/Search, and Enable/Disable Spellcheck. Copy Current Scene copies the Fountain text for the scene where the editor cursor is located.
+
+**View:** Toggle Sidebar, Switch Sidebar Tab (Outline / Notepad), Toggle Timeline View (Alt+T), Typewriter Mode, Zen Mode, Focus Mode, Zoom In / Zoom Out / Reset Editor Scale, Show/Hide Fountain Markup, Open X-Ray Analysis, Show Snapshots.
+
+**Format:** Edit Title Page, Import Structure Template, Renumber Scene Headings, Clear Scene Numbers.
+
+**Settings:** Open Settings, Open Spellcheck Settings, Set Font (Courier Prime / Courier Prime Sans), Set Paper Size (Letter / A4), Theme Manager.
+
+**Help** includes Wiki, Interactive Tutorial, About ActOne, and Report a Bug. The syntax command follows the active document and opens either the Fountain or Markdown guide.
+
+Each command shows its keyboard shortcut when available. Navigate with arrow keys and press Enter to execute. Press Escape to close. Available even when modals are open.
+
+See also [Keyboard Shortcuts Reference](Keyboard-Shortcuts#keyboard-shortcuts).
+
+<a name="script-import"></a>
+
+## Importing Screenplays
+
+Use **Import Screenplay...** from the Welcome screen, editor, or Command Palette (<kbd>Ctrl+K</kbd>) to convert an existing screenplay into an ActOne project.
+
+Supported formats are:
+- PDF Screenplay (<code>.pdf</code>)
+- Final Draft XML (<code>.fdx</code>)
+- Fade In project files (<code>.fadein</code>)
+- Fountain (<code>.fountain</code>)
+- Plain text (<code>.txt</code>)
+- Markdown documents (<code>.md</code>, <code>.markdown</code>)
+
+ActOne converts the source and immediately opens it as an unsaved <code>Untitled.actone</code> project ready for editing, without interrupting you with an immediate save dialog. You can save whenever you are ready (<kbd>Ctrl+S</kbd>).
+
+### Drag-and-Drop
+You can drag and drop any supported file directly into ActOne:
+- **Dropping into the main window**: Opens the file as a new <code>Untitled.actone</code> project.
+- **Dropping into the Project & Scripts pane**: Adds the file directly into your current project as an additional script (or prose document for Markdown).
+
+*Note: When importing PDFs, a brief notice will remind you to review formatting, as PDF exports from different screenwriting programs vary widely.*
+
+See also [Opening Projects](#open-file) · [Creating a New Project](#new-project) · [ActOne Bundle Format (.actone)](Projects-and-Backup#actone-bundle).
+
+<a name="interactive-tutorial"></a>
+
+## Interactive Tutorial
+
+You can launch the **Interactive Tutorials** from the Welcome screen or by searching for it in the Command Palette (<kbd>Ctrl+K</kbd>).
+
+Choose from three interactive learning paths:
+- **Basic UI:** An end-to-end guided walkthrough of the workspace: the Landing Pad (screenplays, prose, and visual canvas), Activity Bar side panels, document tabs, Timeline View (interactive playhead scrubbing & zooming), Timeline Options, and the Status Bar, concluding with power-user Command Palette navigation.
+- **Basic Fountain Syntax:** A hands-on typing sandbox where you practice standard screenplay elements (scene headings, characters, dialogue, parentheticals, transitions, and camera shots) with real-time feedback as you type.
+- **Advanced Syntax:** Master professional screenplay markup — act and sequence sections, scene synopses, color tags, storylines, and production breakdown markers — followed by hands-on navigation in a sample multi-scene project.
+
+See also [Welcome Screen](#welcome-screen) · [Command Palette](#command-palette).
+
+<a name="cli-commands"></a>
+
+## Command Line Interface (CLI)
+
+ActOne can be launched directly from the terminal on **Linux**.
+
+### Basic Usage
+```bash
+actone [file_path]
+
+# Linux (AppImage standalone)
+./ActOne-Screenplay-x86_64.AppImage [file_path]
+```
+
+When launched without arguments, ActOne displays the Welcome screen.
+
+For an AppImage download, allow the file to run as a program in your file manager's Permissions settings before opening it. If it closes immediately, run it from a terminal and include the error message when reporting the problem.
+
+### Supported File Arguments
+Passing a file path opens or imports the document directly:
+
+- **Native Projects & Screenplays**:
+  - `actone screenplay.actone` — Opens the `.actone` project bundle directly into the editor.
+  - `actone script.fountain` — Opens the Fountain screenplay directly with live formatting.
+  - `actone notes.txt` — Opens a plain text file.
+
+- **Instant Imports**:
+  - `actone draft.pdf` — Automatically converts the PDF screenplay and opens it as a project ready for editing.
+  - `actone draft.fdx` — Converts Final Draft XML into an unsaved project.
+  - `actone draft.fadein` — Converts Fade In project files into an unsaved project.
+  - `actone treatment.md` — Converts Markdown as a prose document in an unsaved project.
+
+See also [Opening Projects](#open-file) · [Importing Screenplays](#script-import) · [Welcome Screen](#welcome-screen).
+
+<a name="quick-guide"></a>
+
+## Quick Guide (F1)
+
+Press <kbd>F1</kbd> to open the Quick Guide. Use the search box in the relevant tab.
+
+- **Shortcuts:** The current keyboard shortcut registry, including file actions, navigation, editor commands, and zoom controls.
+- **Quick Actions** lists Command Palette prefixes that jump to scenes, recent projects, and other results.
+- **Syntax Reference:** The current Fountain syntax registry, including scene headings, characters, transitions, actions, shots, lyrics, centered text, dual dialogue, sections, synopses, markers, storylines, and scene colors.
+
+Select **Wiki** in the footer to open the full manual in your browser.
+
+See also [Keyboard Shortcuts Reference](Keyboard-Shortcuts#keyboard-shortcuts) · [Command Palette](#command-palette).
+
+[Back to wiki home](Home)
