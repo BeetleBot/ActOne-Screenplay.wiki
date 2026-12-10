@@ -1,22 +1,21 @@
-# Getting started
+# Install ActOne or open a draft
 
-Install ActOne, open your first project, and learn the main ways to find commands. Start with the [first project walkthrough](First-Project) if you want a complete example.
+If you need the app first, choose a [Windows or Linux download](https://iyal.ink/actone/downloads/). Once ActOne opens, choose the option that fits what you have.
 
-- [Linux Installation and Updates](#linux-installation)
-- [Welcome Screen](#welcome-screen)
-- [Creating a New Project](#new-project)
-- [Project Landing Pad](#landing-pad)
-- [Opening Projects](#open-file)
-- [Recent Files](#recent-files)
-- [Command Palette](#command-palette)
-- [Importing Screenplays](#script-import)
-- [Interactive Tutorial](#interactive-tutorial)
-- [Command Line Interface (CLI)](#cli-commands)
-- [Quick Guide (F1)](#quick-guide)
+- For a blank page, choose **New Project → New Screenplay**. Follow [your first project](First-Project) if you'd like a scene to try.
+- For an ActOne project you already saved, choose **Open Project** and pick the `.actone` file.
+- For a draft from another app, choose **Import Script** on the Welcome screen. Check the imported text, then press **Ctrl+S** to save your ActOne project.
+
+## Look up the details
+
+Open a topic below when you need it.
+
+### Install and open ActOne
 
 <a name="linux-installation"></a>
 
-## Linux Installation and Updates
+<details>
+<summary>Linux Installation and Updates</summary>
 
 ActOne provides a Flatpak repository for Linux. Install from it with:
 
@@ -34,9 +33,12 @@ If you previously installed a standalone Flatpak download, it may still use its 
 
 See also [Command Line Interface (CLI)](#cli-commands).
 
+</details>
+
 <a name="welcome-screen"></a>
 
-## Welcome Screen
+<details>
+<summary>Welcome Screen</summary>
 
 When you launch ActOne with no files open, the Welcome screen appears. From here you can:
 
@@ -56,17 +58,23 @@ The Welcome screen also displays an inspiring rotating writing quote from famous
 
 See also [Creating a New Project](#new-project) · [Opening Projects](#open-file) · [Recent Files](#recent-files).
 
+</details>
+
 <a name="new-project"></a>
 
-## Creating a New Project
+<details>
+<summary>Creating a New Project</summary>
 
 Press <kbd>Ctrl+N</kbd> or open the Command Palette (<kbd>Ctrl+K</kbd>) and choose "New Project" to create a new untitled project tab. Each project is saved as an `.actone` project file, which can contain multiple screenplay drafts and revisions in the Scripts pane. When a new project is created with no scripts, the Landing Pad allows you to create your first script with a single click.
 
 See also [Welcome Screen](#welcome-screen) · [Project Landing Pad](#landing-pad) · [Opening Projects](#open-file) · [File Tabs](Projects-and-Backup#file-tabs).
 
+</details>
+
 <a name="landing-pad"></a>
 
-## Project Landing Pad
+<details>
+<summary>Project Landing Pad</summary>
 
 When you create a new project with no documents, or delete all existing documents from a project, ActOne displays the **Project Workspace** landing pad:
 
@@ -78,9 +86,12 @@ When you create a new project with no documents, or delete all existing document
 
 See also [Creating a New Project](#new-project) · [Scripts Manager (Multi-Document Projects)](Projects-and-Backup#scripts-manager) · [Welcome Screen](#welcome-screen).
 
+</details>
+
 <a name="open-file"></a>
 
-## Opening Projects
+<details>
+<summary>Opening Projects</summary>
 
 Press <kbd>Ctrl+O</kbd> or use the Command Palette (<kbd>Ctrl+K</kbd>) → "Open Project…" to open an `.actone` project (or `.fountain` / `.txt` file) via the native file dialog.
 
@@ -92,9 +103,12 @@ Importing other screenplay formats is separate from opening an existing project.
 
 See also [Welcome Screen](#welcome-screen) · [Creating a New Project](#new-project) · [File Tabs](Projects-and-Backup#file-tabs) · [Recent Files](#recent-files) · [Command Line Interface (CLI)](#cli-commands).
 
+</details>
+
 <a name="recent-files"></a>
 
-## Recent Files
+<details>
+<summary>Recent Files</summary>
 
 The Welcome screen shows your most recently opened files (up to 10) as clickable chips. Click one to re-open it. Hover and click the X to remove an entry from the list. Recent files are remembered across sessions (up to 10 entries), and files that have been moved or deleted are automatically cleaned up on launch.
 
@@ -102,9 +116,14 @@ When you reopen a saved project, ActOne returns to the document you last used, i
 
 See also [Opening Projects](#open-file) · [Welcome Screen](#welcome-screen).
 
+</details>
+
+### Find commands and bring in a draft
+
 <a name="command-palette"></a>
 
-## Command Palette
+<details>
+<summary>Command Palette</summary>
 
 Press <kbd>Ctrl+K</kbd> to open the Command Palette. Type to filter commands across six categories:
 
@@ -124,9 +143,12 @@ Each command shows its keyboard shortcut when available. Navigate with arrow key
 
 See also [Keyboard Shortcuts Reference](Keyboard-Shortcuts#keyboard-shortcuts).
 
+</details>
+
 <a name="script-import"></a>
 
-## Importing Screenplays
+<details>
+<summary>Importing Screenplays</summary>
 
 Use **Import Screenplay...** from the Welcome screen, editor, or Command Palette (<kbd>Ctrl+K</kbd>) to convert an existing screenplay into an ActOne project.
 
@@ -149,9 +171,14 @@ You can drag and drop any supported file directly into ActOne:
 
 See also [Opening Projects](#open-file) · [Creating a New Project](#new-project) · [ActOne Bundle Format (.actone)](Projects-and-Backup#actone-bundle).
 
+</details>
+
+### Learn inside the app
+
 <a name="interactive-tutorial"></a>
 
-## Interactive Tutorial
+<details>
+<summary>Interactive Tutorial</summary>
 
 You can launch the **Interactive Tutorials** from the Welcome screen or by searching for it in the Command Palette (<kbd>Ctrl+K</kbd>).
 
@@ -162,9 +189,12 @@ Choose from three interactive learning paths:
 
 See also [Welcome Screen](#welcome-screen) · [Command Palette](#command-palette).
 
+</details>
+
 <a name="cli-commands"></a>
 
-## Command Line Interface (CLI)
+<details>
+<summary>Command Line Interface (CLI)</summary>
 
 ActOne can be launched directly from the terminal on **Linux**.
 
@@ -196,9 +226,12 @@ Passing a file path opens or imports the document directly:
 
 See also [Opening Projects](#open-file) · [Importing Screenplays](#script-import) · [Welcome Screen](#welcome-screen).
 
+</details>
+
 <a name="quick-guide"></a>
 
-## Quick Guide (F1)
+<details>
+<summary>Open the Quick Guide with F1</summary>
 
 Press <kbd>F1</kbd> to open the Quick Guide. Use the search box in the relevant tab.
 
@@ -209,5 +242,7 @@ Press <kbd>F1</kbd> to open the Quick Guide. Use the search box in the relevant 
 Select **Wiki** in the footer to open the full manual in your browser.
 
 See also [Keyboard Shortcuts Reference](Keyboard-Shortcuts#keyboard-shortcuts) · [Command Palette](#command-palette).
+
+</details>
 
 [Back to wiki home](Home)

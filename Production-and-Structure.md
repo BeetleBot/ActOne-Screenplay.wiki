@@ -1,17 +1,21 @@
-# Production and structure
+# Organize a draft without losing your place
 
-Use sections for hierarchy, storylines for recurring threads, and markers for notes tied to a place in the script. Review the Outline after reordering a scene and preview the result before sharing.
+Start with one change you can see in the Outline. Add more detail as the story takes shape.
 
-- [Scene Highlighting (Color Coding)](#scene-highlighting)
-- [Color Markers & Notes](#notes-markers)
-- [Storyline Tags](#storylines)
-- [Structure Templates](#structure-templates)
-- [Scene Drag-and-Drop Reordering](#scene-reorder)
-- [Structure lines and folding](#structure-lines-and-folding)
+1. Add a line such as `# Act One` above your first scene. Open **Outline** to see the new section.
+2. Add a short recap below a scene heading with `=` followed by the recap. Use a marker for a note you want to come back to.
+3. To change the order, drag a scene by its handle in the Outline. Read the scenes around its new position before saving.
+
+## Look up the details
+
+Open a topic below when you need it.
+
+### Mark scenes and track storylines
 
 <a name="scene-highlighting"></a>
 
-## Scene Highlighting (Color Coding)
+<details>
+<summary>Scene Highlighting (Color Coding)</summary>
 
 Right-click a scene heading and choose **Highlight Scene** → pick a color (Red, Orange, Yellow, Green, Blue, Purple, Pink) or **Clear Highlight** to remove it. Color is stored as `[[color name]]` on the scene heading line. Hex codes also work: `[[#ff0000]]`
 
@@ -21,9 +25,12 @@ Highlighted scenes display colored scene tag text in the editor, color-tinted nu
 
 See also [Color Markers & Notes](#notes-markers) · [Outline Navigator](Workspace-and-Navigation#outline-navigator).
 
+</details>
+
 <a name="notes-markers"></a>
 
-## Color Markers & Notes
+<details>
+<summary>Color Markers &amp; Notes</summary>
 
 Insert inline notes anywhere using double-bracket syntax: `[[marker color: description]]`
 
@@ -35,9 +42,12 @@ Use the right-click menu → **Drop Marker** to insert markers without rememberi
 
 See also [Markers List](Workspace-and-Navigation#markers-list).
 
+</details>
+
 <a name="storylines"></a>
 
-## Storyline Tags
+<details>
+<summary>Storyline Tags</summary>
 
 Tag scene headings with storyline labels using `[[storyline Label]]` syntax on a heading line. Multiple storylines are comma-separated: `[[storyline Plot A, Romance]]`
 
@@ -45,9 +55,14 @@ Storyline labels appear as tags in the Outline Navigator for each scene. The Out
 
 See also [Scene Highlighting (Color Coding)](#scene-highlighting) · [Outline Navigator](Workspace-and-Navigation#outline-navigator).
 
+</details>
+
+### Build and rearrange the structure
+
 <a name="structure-templates"></a>
 
-## Structure Templates
+<details>
+<summary>Structure Templates</summary>
 
 Open the Command Palette → "Import Structure Template" to browse and insert predefined screenplay structures. 8 built-in templates:
 
@@ -64,22 +79,30 @@ The import modal shows a detailed preview of each beat. Choose insertion mode: *
 
 See also [Sections & Hierarchy](Screenplay-Syntax#sections) · [Outline Navigator](Workspace-and-Navigation#outline-navigator).
 
+</details>
+
 <a name="scene-reorder"></a>
 
-## Scene Drag-and-Drop Reordering
+<details>
+<summary>Scene Drag-and-Drop Reordering</summary>
 
 In the Outline Navigator, drag scenes by the grab handle to reorder them. A visual insertion indicator shows where the scene will land, and your screenplay text and formatting update automatically.
 
 See also [Outline Navigator](Workspace-and-Navigation#outline-navigator) · [Structure Templates](#structure-templates).
 
+</details>
+
 <a name="structure-lines-and-folding"></a>
 
-## Structure lines and folding
+<details>
+<summary>Structure lines and folding</summary>
 
 Open the Command Palette and choose **Show Structure Lines** to display the act, sequence, and scene lines in the screenplay margin. Hover over a line to see its heading. Click the line to jump to that heading and move the writing cursor there.
 
 Use the **Collapse** control in the margin to fold an act, sequence, or scene while you work on the surrounding pages. Select **Expand** to see its body again. Folding changes what is visible in the editor and keeps the text in the draft. To change scene order, drag the scene in the Outline.
 
 [Sections and hierarchy](Screenplay-Syntax#sections) · [Outline Navigator](Workspace-and-Navigation#outline-navigator)
+
+</details>
 
 [Back to wiki home](Home)

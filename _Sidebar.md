@@ -1,15 +1,27 @@
-- [Home](Home)
+[Home](Home)
+
+**Start here**
+
 - [Your first project](First-Project)
-- [Getting started](Getting-Started)
-- [Projects and backup](Projects-and-Backup)
-- [Screenplay syntax](Screenplay-Syntax)
-- [Writing and editing](Writing-and-Editing)
+- [Install or open a draft](Getting-Started)
+
+**Write and plan**
+
+- [Screenplay basics](Screenplay-Syntax)
+- [Writing tools](Writing-and-Editing)
+- [Find your way around](Workspace-and-Navigation)
 - [Prose and Canvas](Prose-and-Canvas)
-- [Workspace and navigation](Workspace-and-Navigation)
-- [Production and structure](Production-and-Structure)
-- [Exporting and sharing](Exporting-and-Sharing)
-- [Settings and accessibility](Settings-and-Accessibility)
-- [UrAI](UrAI)
+- [Organize your story](Production-and-Structure)
+
+**Save and share**
+
+- [Projects and backups](Projects-and-Backup)
+- [Export a draft](Exporting-and-Sharing)
+
+**Look something up**
+
 - [Keyboard shortcuts](Keyboard-Shortcuts)
+- [Settings](Settings-and-Accessibility)
+- [UrAI](UrAI)
 - [Troubleshooting](Troubleshooting)
-- [Contributing and desktop architecture](Contributing)
+- [Contributing](Contributing)

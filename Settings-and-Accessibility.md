@@ -1,18 +1,21 @@
-# Settings and accessibility
+# Make the editor comfortable
 
-Settings cover editor behavior, optional dictionaries, appearance, and autosave. Use the operating system display settings to change overall interface scale and the editor zoom to change the writing surface.
+Press **Ctrl+,** to open Settings. You can change one thing at a time and go back to your draft to see how it feels.
 
-- [Spellcheck](#spellcheck)
-- [Settings Overview](#settings-overview)
-- [Theme Manager & Custom Themes](#theme-manager)
-- [Font & Paper Settings](#font-paper)
-- [Interface Scaling & Display DPI](#interface-scale)
-- [Auto-Save](#auto-save)
-- [Editor Preferences](#editor-settings)
+1. To make the writing larger, use **Ctrl+=**. Use **Ctrl+-** to make it smaller and **Ctrl+0** to reset the zoom.
+2. If you want spelling suggestions, open **Settings → Spellcheck** and choose a dictionary.
+3. If you want changes saved during pauses, enable **Auto-save** in **Settings → General** and save the project once with **Ctrl+S**.
+
+## Look up the details
+
+Open a topic below when you need it.
+
+### Set up ActOne
 
 <a name="spellcheck"></a>
 
-## Spellcheck
+<details>
+<summary>Spellcheck</summary>
 
 ActOne includes an optional offline spellcheck engine. It is disabled by default so you can enable it when you want spelling assistance without changing screenplay-specific capitalization.
 
@@ -26,9 +29,12 @@ Screenplay terms, scene headings, character names, transitions, and other Founta
 
 See also [Settings Overview](#settings-overview) · [Status Bar](Workspace-and-Navigation#status-bar).
 
+</details>
+
 <a name="settings-overview"></a>
 
-## Settings Overview
+<details>
+<summary>Settings Overview</summary>
 
 Press <kbd>Ctrl+,</kbd> or use the Command Palette → "Open Settings…" to open the Settings window. It has five tabs: General, Editor, Spellcheck, Snapshots, and UrAI.
 
@@ -48,9 +54,14 @@ After upgrading from an older desktop installation, your settings may start at t
 
 See also [Theme Manager & Custom Themes](#theme-manager) · [Auto-Save](#auto-save) · [Font & Paper Settings](#font-paper) · [Interface Scaling & Display DPI](#interface-scale) · [Editor Preferences](#editor-settings).
 
+</details>
+
+### Change appearance and layout
+
 <a name="theme-manager"></a>
 
-## Theme Manager & Custom Themes
+<details>
+<summary>Theme Manager &amp; Custom Themes</summary>
 
 ActOne ships with **17 built-in themes** organized into sections, with per-family adaptive variants. Each section has a shared design language:
 
@@ -100,9 +111,12 @@ ActOne is crafted with a warm, tactile, literary aesthetic designed to keep you 
 
 See also [Settings Overview](#settings-overview) · [Font & Paper Settings](#font-paper).
 
+</details>
+
 <a name="font-paper"></a>
 
-## Font & Paper Settings
+<details>
+<summary>Font &amp; Paper Settings</summary>
 
 Two settings available in Settings → General and Editor:
 
@@ -112,9 +126,12 @@ Two settings available in Settings → General and Editor:
 
 See also [Settings Overview](#settings-overview) · [PDF Export](Exporting-and-Sharing#export-pdf).
 
+</details>
+
 <a name="interface-scale"></a>
 
-## Interface Scaling & Display DPI
+<details>
+<summary>Interface Scaling &amp; Display DPI</summary>
 
 Interface scaling is handled automatically by your operating system's native display scaling and DPI settings, ensuring crisp text rendering, flawless caret placement, and artifact-free UI scaling across Windows and Linux.
 
@@ -127,17 +144,25 @@ You can also adjust the Editor Zoom slider in the Quick Settings menu (gear icon
 
 See also [Settings Overview](#settings-overview) · [Editor Zoom](Writing-and-Editing#editor-zoom).
 
+</details>
+
 <a name="auto-save"></a>
 
-## Auto-Save
+<details>
+<summary>Auto-Save</summary>
 
 Enable **Auto-save** in **Settings → General**. Save a new project once to give it a file path. ActOne saves pending edits to the active saved project when you pause typing. Use **Ctrl+S** when you need to save immediately, such as before switching to another project.
 
 See also [Saving Projects](Projects-and-Backup#save) · [Settings Overview](#settings-overview).
 
+</details>
+
+### Save while you write
+
 <a name="editor-settings"></a>
 
-## Editor Preferences
+<details>
+<summary>Editor Preferences</summary>
 
 The Editor tab in Settings controls:
 
@@ -152,5 +177,7 @@ The Editor tab in Settings controls:
 - **Focus Mode**: Dim all lines except the active cursor line.
 
 See also [Settings Overview](#settings-overview) · [Autocomplete & Ghost Text](Writing-and-Editing#autocomplete) · [Smart Quotes](Writing-and-Editing#smart-quotes) · [Auto-Match Parentheses](Writing-and-Editing#auto-parentheses) · [Typewriter Mode](Writing-and-Editing#typewriter-mode) · [Hide Fountain Markup](Writing-and-Editing#hide-syntax) · [Focus Mode (Line Focus)](Writing-and-Editing#focus-mode).
+
+</details>
 
 [Back to wiki home](Home)

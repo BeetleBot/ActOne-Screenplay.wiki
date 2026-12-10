@@ -1,10 +1,14 @@
 # Your first project
 
-## Create and save a screenplay
+Let's write a short scene and turn it into a PDF. Use the example below so you can focus on learning the app. If you already have a draft, you can [import it](Getting-Started#script-import) and skip to the export step.
 
-1. Launch ActOne and choose **New Project**. In the project workspace, select **New Screenplay**.
-2. Paste the scene below into the screenplay editor. Leave the blank lines in place so ActOne can identify the different elements.
-3. Press **Ctrl+S** and choose a location for the `.actone` file. Reopen that file when you want to continue working.
+## 1. Open a blank screenplay
+
+Open ActOne and choose **New Project**, then **New Screenplay**. You'll see the writing area. If the new screenplay already contains sample text, select it before pasting the example.
+
+## 2. Try a scene
+
+Copy this into the editor. Keep the blank lines so ActOne can tell where a scene or speech begins.
 
 ```text
 INT. FERRY TERMINAL - NIGHT
@@ -20,20 +24,38 @@ EXT. FERRY DOCK - NIGHT
 A deckhand waves a flashlight from the end of the pier.
 ```
 
-The first and last blocks begin with scene headings. **MIRA** is the character cue, the line in parentheses gives a delivery direction, and the following line is dialogue. The other paragraphs are action. If a line gets the wrong format, first check its surrounding blank lines. Use a Fountain prefix to force the intended element when needed. [Screenplay syntax](Screenplay-Syntax)
+Look for two scene headings and a short speech. **MIRA** tells ActOne who is speaking. The line in parentheses tells us how she says it. If the dialogue looks like action, check that there's a blank line before **MIRA** and no blank line between her name and the speech. [Learn more about screenplay formatting](Screenplay-Syntax)
 
-## Navigate and plan
+## 3. Save your project
 
-1. Open **Outline** from the Activity Bar. Select **EXT. FERRY DOCK - NIGHT** to move to the second scene.
-2. Press **Ctrl+K**, type `sc. ferry dock`, and select the matching scene. This works even when the Outline is closed.
-3. Open **Project** from the Activity Bar. Use its add button to create a Markdown document for a treatment or a Canvas for a visual plan. Use the document list to switch back to the screenplay before exporting.
+Press **Ctrl+S**, choose a folder you'll remember, and name it **Last Ferry.actone**. That `.actone` file is the one to reopen when you want to keep writing.
 
-## Export a reading copy
+To jump to the second scene, choose **Outline** on the left and click **EXT. FERRY DOCK - NIGHT**. You can also press **Ctrl+K**, type `sc. ferry dock`, and pick the matching scene.
 
-1. With the screenplay active, press **Ctrl+P**. Use **Fit page** for the whole sheet or **Fit width** to inspect the text.
-2. Check scene headings, dialogue, and the page breaks. If the draft has a title page, choose whether to include it.
-3. Save the PDF and select **Open file** to check it in your PDF reader. Keep the `.actone` project for future edits.
+<details>
+<summary>See the Outline in ActOne</summary>
 
-When a collaborator needs editable screenplay text, use **Ctrl+Shift+P** and choose Fountain, Final Draft, or Fade In. For an existing draft, import it, check the converted scene headings and dialogue, and save the resulting project before editing. [Importing screenplays](Getting-Started#script-import) · [Exporting and sharing](Exporting-and-Sharing)
+![ActOne with scene headings in the Outline on the left and the screenplay on the right](images/scene-navigator.webp)
+
+The scene list is on the left and the screenplay stays open beside it.
+
+</details>
+
+## 4. Make a PDF
+
+1. Keep your screenplay open and press **Ctrl+P**.
+2. Review the page in the preview. Choose **Fit page** to see the whole sheet or **Fit width** to make the text easier to read. If your draft has a title page, you can choose whether to include it.
+3. Save the PDF, then choose **Open file** to see the copy you can share. Keep the saved `.actone` project handy for edits.
+
+<details>
+<summary>See the PDF preview in ActOne</summary>
+
+![ActOne PDF export window with settings on the left and the preview on the right](images/pdf-preview.webp)
+
+Export settings are on the left. The preview shows the page on the right.
+
+</details>
+
+You've saved a project and made a reading copy. If you want to keep going, open **Project** on the left and use the add button to create a treatment or planning board. If someone needs an editable script, press **Ctrl+Shift+P** to export to Fountain, Final Draft, or Fade In. [Prose and Canvas](Prose-and-Canvas) · [More export options](Exporting-and-Sharing)
 
 [Back to wiki home](Home)

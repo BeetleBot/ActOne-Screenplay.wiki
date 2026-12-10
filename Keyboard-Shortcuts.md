@@ -6,9 +6,11 @@ These are the key combinations from the desktop shortcut registry. Some commands
 
 <a name="keyboard-shortcuts"></a>
 
-## Keyboard Shortcuts Reference
+## Find a shortcut
 
-**File & Document**
+Use your browser’s find command to search this page, or press **F1** in ActOne to search the Quick Guide.
+
+### File & Document
 
 | Action | Shortcut |
 |--------|----------|
@@ -22,7 +24,7 @@ These are the key combinations from the desktop shortcut registry. Some commands
 | Next Tab | <kbd>Ctrl</kbd> + <kbd>Tab</kbd> |
 | Previous Tab | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> |
 
-**Editor & Formatting**
+### Editor & Formatting
 
 | Action | Shortcut |
 |--------|----------|
@@ -35,7 +37,7 @@ These are the key combinations from the desktop shortcut registry. Some commands
 | Undo | <kbd>Ctrl</kbd> + <kbd>Z</kbd> |
 | Redo | <kbd>Ctrl</kbd> + <kbd>Y</kbd> |
 
-**Navigation & View**
+### Navigation & View
 
 | Action | Shortcut |
 |--------|----------|
@@ -52,7 +54,7 @@ These are the key combinations from the desktop shortcut registry. Some commands
 | Toggle Timeline View | <kbd>Alt</kbd> + <kbd>T</kbd> |
 | Settings | <kbd>Ctrl</kbd> + <kbd>,</kbd> |
 
-**Zoom & Interface**
+### Zoom & Interface
 
 | Action | Shortcut |
 |--------|----------|

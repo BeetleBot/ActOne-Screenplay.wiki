@@ -1,22 +1,23 @@
-# Prose and Canvas
+# Make room for your story notes
 
-Keep treatments and research in prose documents, and use Canvas for visual plans. Add either document type from **Project & Scripts** or the project landing pad.
+Keep your screenplay open in the same project as your treatment, research, or a board of ideas.
+
+1. Open **Project** on the left and use the add button. Choose prose for a document or Canvas for a board.
+2. In prose, type `# Treatment` to make a heading, then write a paragraph. On a Canvas, add two text items and try joining them with an arrow.
+3. Press **Ctrl+S** to save your project with the new document inside it.
 
 In a prose document, use **Insert Image…**, paste a picture, or drop a PNG, JPEG, or WebP onto the editor. Enter a description and choose whether to keep the image or use a smaller optimized copy. When Markdown export creates an adjacent image folder, send it with the Markdown file so the relative image links continue to work.
 
-- [Canvas](#canvas)
-- [Prose & Markdown Editing](#prose-markdown-editor)
-- [Markdown & Prose Overview](#markdown-overview)
-- [Headings & Section Dividers](#markdown-headings)
-- [Text Formatting & Emphasis](#markdown-formatting)
-- [Lists & Interactive Task Checkboxes](#markdown-lists)
-- [Blockquotes & Stepped Rails](#markdown-blockquotes)
-- [Tables & Grid Formatting](#markdown-tables)
-- [Fenced Code Blocks & Preformatted Text](#markdown-codeblocks)
+## Look up the details
+
+Open a topic below when you need it.
+
+### Work in prose or on a board
 
 <a name="canvas"></a>
 
-## Canvas
+<details>
+<summary>Canvas</summary>
 
 Canvas is a hand-drawn space for planning your story with text, shapes, arrows, and pictures.
 
@@ -30,9 +31,12 @@ Save your project normally, or press Ctrl/Command+S. Canvas documents and their 
 
 Use **Save as image**, or press Ctrl/Command+P while Canvas is active, to export a picture of your board. Existing screenplay and prose projects continue to open. Saving an older project upgrades its storage format. Use the current app version for projects containing Canvas documents.
 
+</details>
+
 <a name="prose-markdown-editor"></a>
 
-## Prose & Markdown Editing
+<details>
+<summary>Prose &amp; Markdown Editing</summary>
 
 ActOne's Prose & Markdown editor provides an intuitive, formatted Markdown editing experience with live inline decorations:
 
@@ -61,9 +65,12 @@ Imported PNG, JPEG, and WebP images are embedded in prose PDFs in all five expor
 
 See also [Markdown & Prose Overview](#markdown-overview) · [Lists & Interactive Task Checkboxes](#markdown-lists) · [Blockquotes & Stepped Rails](#markdown-blockquotes) · [Tables & Grid Formatting](#markdown-tables) · [Document Notepad](Workspace-and-Navigation#notepad).
 
+</details>
+
 <a name="markdown-overview"></a>
 
-## Markdown & Prose Overview
+<details>
+<summary>Get started with Markdown</summary>
 
 ActOne features first-class multi-document workspace support. In addition to industry-standard Fountain screenplays, you can create and edit **Prose Documents (`.md`)** directly inside your `.actone` project bundles.
 
@@ -93,9 +100,14 @@ ActOne's Prose editor renders Markdown elements with live inline visual styling 
 
 See also [Headings & Section Dividers](#markdown-headings) · [Text Formatting & Emphasis](#markdown-formatting) · [Lists & Interactive Task Checkboxes](#markdown-lists) · [Blockquotes & Stepped Rails](#markdown-blockquotes) · [Prose & Markdown Editing](#prose-markdown-editor).
 
+</details>
+
+### Format your prose
+
 <a name="markdown-headings"></a>
 
-## Headings & Section Dividers
+<details>
+<summary>Headings &amp; Section Dividers</summary>
 
 Structure your prose documents into hierarchical sections using Markdown heading prefixes:
 
@@ -123,9 +135,12 @@ or
 
 See also [Markdown & Prose Overview](#markdown-overview) · [Text Formatting & Emphasis](#markdown-formatting) · [Outline Navigator](Workspace-and-Navigation#outline-navigator).
 
+</details>
+
 <a name="markdown-formatting"></a>
 
-## Text Formatting & Emphasis
+<details>
+<summary>Text Formatting &amp; Emphasis</summary>
 
 Style inline words and phrases with standard Markdown emphasis:
 
@@ -159,9 +174,12 @@ ActOne displays an external link affordance icon next to the link so you can ope
 
 See also [Markdown & Prose Overview](#markdown-overview) · [Headings & Section Dividers](#markdown-headings) · [Lists & Interactive Task Checkboxes](#markdown-lists).
 
+</details>
+
 <a name="markdown-lists"></a>
 
-## Lists & Interactive Task Checkboxes
+<details>
+<summary>Lists &amp; Interactive Task Checkboxes</summary>
 
 Create bulleted lists, sequential numbered steps, and interactive to-do checklists in your notes and prose documents.
 
@@ -200,9 +218,12 @@ Create task checkboxes for production to-do lists and revision trackers:
 
 See also [Markdown & Prose Overview](#markdown-overview) · [Blockquotes & Stepped Rails](#markdown-blockquotes) · [To-Do Tasks](Workspace-and-Navigation#tasks).
 
+</details>
+
 <a name="markdown-blockquotes"></a>
 
-## Blockquotes & Stepped Rails
+<details>
+<summary>Blockquotes &amp; Stepped Rails</summary>
 
 Highlight important quotes, voice-over transcripts, or script citations using blockquotes.
 
@@ -231,9 +252,12 @@ Nest blockquotes for character back-and-forths or threaded notes:
 
 See also [Markdown & Prose Overview](#markdown-overview) · [Lists & Interactive Task Checkboxes](#markdown-lists) · [Prose & Markdown Editing](#prose-markdown-editor).
 
+</details>
+
 <a name="markdown-tables"></a>
 
-## Tables & Grid Formatting
+<details>
+<summary>Tables &amp; Grid Formatting</summary>
 
 Create structured tables for character grids, schedule timelines, scene breakdowns, or budget summaries.
 
@@ -275,16 +299,19 @@ PDF exports include imported pictures. Markdown exports place pictures in a fold
 
 See also [Markdown & Prose Overview](#markdown-overview) · [Prose & Markdown Editing](#prose-markdown-editor) · [Fenced Code Blocks & Preformatted Text](#markdown-codeblocks).
 
+</details>
+
 <a name="markdown-codeblocks"></a>
 
-## Fenced Code Blocks & Preformatted Text
+<details>
+<summary>Fenced Code Blocks &amp; Preformatted Text</summary>
 
 Embed multi-line technical snippets, camera rig setups, or preformatted text blocks using fenced code blocks.
 
 ### Creating Code Blocks
 Wrap the content in triple backticks:
 
-```markdown
+````markdown
 ```json
 {
   "scene": "Opening Teaser",
@@ -292,10 +319,12 @@ Wrap the content in triple backticks:
   "lens": "Signature Prime 35mm"
 }
 ```
-```
+````
 
 Code blocks render in a high-contrast monospace container with distinct background tinting and preserved whitespace formatting.
 
 See also [Markdown & Prose Overview](#markdown-overview) · [Text Formatting & Emphasis](#markdown-formatting) · [Tables & Grid Formatting](#markdown-tables).
+
+</details>
 
 [Back to wiki home](Home)

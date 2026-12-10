@@ -1,19 +1,23 @@
-# Projects and backup
+# Save a draft and keep a copy
 
-The project is the file you save and move. Documents are the individual screenplays, prose files, and canvases inside it. Open the project before choosing the document you want to edit.
+Think of an `.actone` project as one file that holds your drafts, notes, and boards. Save the project whenever you want to keep changes to any of them.
+
+1. Press **Ctrl+S** to save the project. If this is your first save, choose a folder you'll remember.
+2. Open **Project** on the left to switch drafts. To try a big rewrite, open the draft's three-dot menu and choose **Duplicate**.
+3. To check an earlier version, open **Snapshots** and choose **Open as File** on the copy you want to read.
 
 For a complete backup, copy the saved project and its associated snapshot folder. The latter lives under the hidden `.snapshots` directory next to the project. To retrieve a draft safely, use **Open as File** on a snapshot and save the recovered copy under a new name.
 
-- [Snapshots (Version History)](#snapshots)
-- [Scripts Manager (Multi-Document Projects)](#scripts-manager)
-- [File Tabs](#file-tabs)
-- [ActOne Bundle Format (.actone)](#actone-bundle)
-- [Saving Projects](#save)
-- [Title Page Editor](#title-page-editor)
+## Look up the details
+
+Open a topic below when you need it.
+
+### Recover an earlier draft
 
 <a name="snapshots"></a>
 
-## Snapshots (Version History)
+<details>
+<summary>Snapshots (Version History)</summary>
 
 The Snapshots panel saves point-in-time copies of your screenplay for easy rollback. Enable via Settings → Snapshots.
 
@@ -35,9 +39,14 @@ If the snapshot list is missing or damaged, ActOne can rebuild it from saved sna
 
 See also [Sidebar Panels Overview](Workspace-and-Navigation#sidebar-panels) · [Settings Overview](Settings-and-Accessibility#settings-overview).
 
+</details>
+
+### Organize and save your projects
+
 <a name="scripts-manager"></a>
 
-## Scripts Manager (Multi-Document Projects)
+<details>
+<summary>Manage drafts in the Project panel</summary>
 
 Open **Project** in the Activity Bar to manage the screenplays, prose documents, and canvases inside an `.actone` project.
 
@@ -51,9 +60,12 @@ Open **Project** in the Activity Bar to manage the screenplays, prose documents,
 
 See also [ActOne Bundle Format (.actone)](#actone-bundle) · [Sidebar Panels Overview](Workspace-and-Navigation#sidebar-panels).
 
+</details>
+
 <a name="file-tabs"></a>
 
-## File Tabs
+<details>
+<summary>File Tabs</summary>
 
 Open multiple projects simultaneously as tabs in the header bar:
 
@@ -66,9 +78,12 @@ Open multiple projects simultaneously as tabs in the header bar:
 
 See also [Opening Projects](Getting-Started#open-file) · [Creating a New Project](Getting-Started#new-project) · [Scripts Manager (Multi-Document Projects)](#scripts-manager).
 
+</details>
+
 <a name="actone-bundle"></a>
 
-## ActOne Bundle Format (.actone)
+<details>
+<summary>What is inside an .actone file?</summary>
 
 The **.actone** format packages your entire project into a single portable file:
 
@@ -85,9 +100,12 @@ Saving a supported older project can update its storage format. Keep a backup be
 
 See also [Scripts Manager (Multi-Document Projects)](#scripts-manager) · [Sidebar Panels Overview](Workspace-and-Navigation#sidebar-panels) · [Saving Projects](#save).
 
+</details>
+
 <a name="save"></a>
 
-## Saving Projects
+<details>
+<summary>Saving Projects</summary>
 
 <kbd>Ctrl+S</kbd> saves the active project. For .actone projects, this saves all documents, notes, tasks, and settings. For plain .fountain files, it writes the Fountain text directly.
 
@@ -99,9 +117,12 @@ When closing the app, ActOne checks all open projects for unsaved changes and pr
 
 See also [ActOne Bundle Format (.actone)](#actone-bundle) · [File Tabs](#file-tabs) · [Auto-Save](Settings-and-Accessibility#auto-save).
 
+</details>
+
 <a name="title-page-editor"></a>
 
-## Title Page Editor
+<details>
+<summary>Title Page Editor</summary>
 
 Open the Command Palette → "Edit Title Page" to set your screenplay's metadata. Two views:
 
@@ -112,5 +133,7 @@ Open the Command Palette → "Edit Title Page" to set your screenplay's metadata
 Fields are stored in standard Fountain title page format (`Title:`, `Author:`, `Credit:`, `Source:`, `Contact:`, `Draft date:`). The title page appears in PDF exports. "Apply to Document" merges the edited title page back into the full screenplay text.
 
 See also [PDF Export](Exporting-and-Sharing#export-pdf) · [ActOne Bundle Format (.actone)](#actone-bundle).
+
+</details>
 
 [Back to wiki home](Home)

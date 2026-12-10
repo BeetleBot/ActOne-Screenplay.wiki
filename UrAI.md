@@ -1,16 +1,21 @@
-# UrAI
+# Try UrAI when you're ready
 
-UrAI is optional. Choose a provider before starting a conversation or translation. If your endpoint is remote, the provider receives the content required for the request. Check its data policy before sending a private draft.
+You can write, save, and export without setting up UrAI. Set it up when you want a writing assistant or a translated copy of your draft.
 
-- [UrAI AI Feature Overview](#urai-overview)
-- [Configuring UrAI (AI Providers)](#urai-configure)
-- [Using UrAI Chat](#urai-chat)
-- [Whole Document Translation](#urai-translate)
-- [Quick AI Model Switcher](#urai-quick-model-switcher)
+1. Open **Settings → UrAI** and choose an AI provider. Use Ollama with a local model, or enter the details for an OpenAI-compatible endpoint.
+2. Open your draft and press **Alt+M**. Start with a small question, such as asking for three possible titles based on a premise you type.
+3. If you ask UrAI to read your script, review the access prompt. For a remote endpoint, your provider receives the messages and script material needed for the request.
+
+## Look up the details
+
+Open a topic below when you need it.
+
+### Set up and use UrAI
 
 <a name="urai-overview"></a>
 
-## UrAI AI Feature Overview
+<details>
+<summary>UrAI AI Feature Overview</summary>
 
 **UrAI** is ActOne's integrated AI feature suite. The right sidebar companion, **UrAI**, provides an intelligent conversational assistant for discussing, exploring, and analyzing your screenplay.
 
@@ -27,9 +32,12 @@ UrAI is optional. Choose a provider before starting a conversation or translatio
 
 See also [Configuring UrAI (AI Providers)](#urai-configure) · [Using UrAI Chat](#urai-chat).
 
+</details>
+
 <a name="urai-configure"></a>
 
-## Configuring UrAI (AI Providers)
+<details>
+<summary>Connect an AI provider</summary>
 
 Before using UrAI, you can configure an AI provider in **Settings** (`Ctrl+,`) → **UrAI** tab.
 
@@ -51,9 +59,12 @@ Before using UrAI, you can configure an AI provider in **Settings** (`Ctrl+,`) �
 
 See also [UrAI AI Feature Overview](#urai-overview) · [Settings Overview](Settings-and-Accessibility#settings-overview).
 
+</details>
+
 <a name="urai-chat"></a>
 
-## Using UrAI Chat
+<details>
+<summary>Using UrAI Chat</summary>
 
 Use UrAI to brainstorm and discuss your writing. Set up your provider in Settings → UrAI.
 
@@ -69,9 +80,14 @@ Use UrAI to brainstorm and discuss your writing. Set up your provider in Setting
 
 See also [UrAI AI Feature Overview](#urai-overview) · [Configuring UrAI (AI Providers)](#urai-configure).
 
+</details>
+
+### Translate or change models
+
 <a name="urai-translate"></a>
 
-## Whole Document Translation
+<details>
+<summary>Whole Document Translation</summary>
 
 ActOne allows you to translate an entire screenplay or prose document to any supported language without disrupting your writing workflow.
 
@@ -94,9 +110,12 @@ ActOne allows you to translate an entire screenplay or prose document to any sup
 
 See also [UrAI AI Feature Overview](#urai-overview) · [Configuring UrAI (AI Providers)](#urai-configure).
 
+</details>
+
 <a name="urai-quick-model-switcher"></a>
 
-## Quick AI Model Switcher
+<details>
+<summary>Quick AI Model Switcher</summary>
 
 You can instantly switch active AI models without navigating through the full Settings window.
 
@@ -110,5 +129,7 @@ You can instantly switch active AI models without navigating through the full Se
 4. When closed with <kbd>Esc</kbd> or upon model selection, editor focus and cursor viewport position are automatically restored.
 
 See also [Configuring UrAI (AI Providers)](#urai-configure) · [UrAI AI Feature Overview](#urai-overview).
+
+</details>
 
 [Back to wiki home](Home)

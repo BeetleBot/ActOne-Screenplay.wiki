@@ -1,34 +1,32 @@
-# Writing and editing
+# Make a small revision
 
-Use the editor controls to shape the draft and move through it. For a full list of commands and key combinations, see [Keyboard shortcuts](Keyboard-Shortcuts).
+Start with the edit you need. The other tools are here when you're ready for them.
 
-- [Tab-to-Cycle Line Prefixes](#tab-cycle)
-- [Smart Newline Handling](#smart-newline)
-- [Autocomplete & Ghost Text](#autocomplete)
-- [Smart Quotes](#smart-quotes)
-- [Auto-Match Parentheses](#auto-parentheses)
-- [Typewriter Mode](#typewriter-mode)
-- [Hide Fountain Markup](#hide-syntax)
-- [Focus Mode (Line Focus)](#focus-mode)
-- [Fix Formatting](#fix-formatting)
-- [Editor Zoom](#editor-zoom)
-- [Transform Case](#transform-case)
-- [Look Up Word](#look-up)
-- [Search & Replace](#search-replace)
-- [Scene Numbers](#scene-numbers)
-- [Editor line numbers](#editor-line-numbers)
+1. Press **Ctrl+F** and type a word or phrase from your scene. Use the result controls to move through matches.
+2. If you use **Replace All**, check your matches first. For a smaller edit, select the text in the editor and change it directly.
+3. Press **Ctrl+S** when you're happy with the changes. Use [keyboard shortcuts](Keyboard-Shortcuts) to look up a command you use often.
+
+## Look up the details
+
+Open a topic below when you need it.
+
+### Help while you type
 
 <a name="tab-cycle"></a>
 
-## Tab-to-Cycle Line Prefixes
+<details>
+<summary>Tab-to-Cycle Line Prefixes</summary>
 
 Press <kbd>Tab</kbd> at the start of a line to cycle through Fountain prefixes: `@` (forced character) → `.` (forced heading) → `>` (forced transition) → back to normal. Each press advances to the next in the cycle. On lines with existing text, the prefix is prepended; on empty lines, the prefix is set directly.
 
 See also [Character Names](Screenplay-Syntax#character-names) · [Scene Headings / Sluglines](Screenplay-Syntax#scene-headings) · [Transitions](Screenplay-Syntax#transitions).
 
+</details>
+
 <a name="smart-newline"></a>
 
-## Smart Newline Handling
+<details>
+<summary>Smart Newline Handling</summary>
 
 When you press <kbd>Enter</kbd> after a scene heading, character name, parenthetical, dialogue, transition, or shot line, ActOne automatically inserts the correct blank line spacing required by Fountain syntax. No need to manually add blank lines.
 
@@ -36,9 +34,12 @@ Additionally, pressing `(` on a blank line after a character name automatically 
 
 See also [Tab-to-Cycle Line Prefixes](#tab-cycle) · [Auto-Match Parentheses](#auto-parentheses).
 
+</details>
+
 <a name="autocomplete"></a>
 
-## Autocomplete & Ghost Text
+<details>
+<summary>Autocomplete &amp; Ghost Text</summary>
 
 ActOne provides inline ghost text suggestions as you type:
 
@@ -51,25 +52,36 @@ Press <kbd>Tab</kbd> to accept the ghost suggestion, or <kbd>ArrowDown</kbd> to 
 
 See also [Smart Quotes](#smart-quotes) · [Smart Newline Handling](#smart-newline) · [Character Names](Screenplay-Syntax#character-names).
 
+</details>
+
 <a name="smart-quotes"></a>
 
-## Smart Quotes
+<details>
+<summary>Smart Quotes</summary>
 
 Straight quotation marks (`"` and `'`) are automatically converted to smart curly quotes (`"` and `"`) as you type based on the preceding character (open vs. close detection). Toggle in Settings → Editor → Smart Quotes.
 
 See also [Autocomplete & Ghost Text](#autocomplete) · [Auto-Match Parentheses](#auto-parentheses).
 
+</details>
+
 <a name="auto-parentheses"></a>
 
-## Auto-Match Parentheses
+<details>
+<summary>Auto-Match Parentheses</summary>
 
 When enabled, typing `(` inserts `()` and places the cursor between them. If the next character is already `)`, it jumps over it instead. Toggle in Settings → Editor → Auto-Match Parentheses.
 
 See also [Smart Quotes](#smart-quotes) · [Parentheticals (Wrylies)](Screenplay-Syntax#parentheticals).
 
+</details>
+
+### Change how the draft looks
+
 <a name="typewriter-mode"></a>
 
-## Typewriter Mode
+<details>
+<summary>Typewriter Mode</summary>
 
 Line numbers appear at the left edge of the editor. Toggle them in Settings > Editor > Line Numbers or search Show Line Numbers / Hide Line Numbers in the command palette. The current cursor line has a highlighted, bold line number. They count text lines, not scenes, and are not exported.
 
@@ -77,25 +89,34 @@ Keeps your active editing line vertically centered on screen. As you type, the p
 
 See also [Hide Fountain Markup](#hide-syntax) · [Editor Zoom](#editor-zoom) · [Focus Mode (Line Focus)](#focus-mode).
 
+</details>
+
 <a name="hide-syntax"></a>
 
-## Hide Fountain Markup
+<details>
+<summary>Hide Fountain Markup</summary>
 
 Toggle "Hide Fountain Markup" via Command Palette or Quick Settings to hide syntax prefixes (`.`, `@`, `!`, `>`, `~`, `#`, `=`, `^`, `!!`, `[[…]]`) from view on non-active lines. The active (cursor) line always shows prefixes so you can edit. Gives a clean manuscript-like reading experience.
 
 See also [Typewriter Mode](#typewriter-mode) · [Zen Mode (Distraction-Free)](Workspace-and-Navigation#zen-mode) · [Focus Mode (Line Focus)](#focus-mode).
 
+</details>
+
 <a name="focus-mode"></a>
 
-## Focus Mode (Line Focus)
+<details>
+<summary>Focus Mode (Line Focus)</summary>
 
 Toggle Focus Mode via Settings or Command Palette to fade out all lines except the one your cursor is on. The active line stays fully visible while every other line is dimmed. Helps you concentrate on one line at a time. Combine with Typewriter Mode and Hide Syntax for a truly distraction-free experience.
 
 See also [Hide Fountain Markup](#hide-syntax) · [Typewriter Mode](#typewriter-mode) · [Zen Mode (Distraction-Free)](Workspace-and-Navigation#zen-mode).
 
+</details>
+
 <a name="fix-formatting"></a>
 
-## Fix Formatting
+<details>
+<summary>Fix Formatting</summary>
 
 Run **Fix Formatting** via the Command Palette (<kbd>Ctrl+K</kbd>) to instantly clean and reformat your screenplay according to industry standard layout rules.
 
@@ -110,17 +131,25 @@ Upon execution, a summary modal opens displaying the total number of lines remov
 
 See also [Inline Text Formatting](Screenplay-Syntax#inline-formatting) · [Search & Replace](#search-replace).
 
+</details>
+
+### Edit and find text
+
 <a name="editor-zoom"></a>
 
-## Editor Zoom
+<details>
+<summary>Editor Zoom</summary>
 
 Zoom the editor text from **50% to 400%** using <kbd>Ctrl+=</kbd> (zoom in), <kbd>Ctrl+-</kbd> (zoom out), and <kbd>Ctrl+0</kbd> (reset to 100%). Step size is 10%. Also adjustable via Quick Settings slider or Settings → Editor → Editor Zoom. Your preferred zoom level is saved automatically.
 
 See also [Typewriter Mode](#typewriter-mode) · [Interface Scaling & Display DPI](Settings-and-Accessibility#interface-scale).
 
+</details>
+
 <a name="transform-case"></a>
 
-## Transform Case
+<details>
+<summary>Transform Case</summary>
 
 Right-click a selection and choose Transform Case to convert between UPPERCASE, Title Case, or lowercase. Useful for normalizing character names and scene headings.
 
@@ -130,17 +159,23 @@ Right-click a selection and choose Transform Case to convert between UPPERCASE, 
 
 See also [Inline Text Formatting](Screenplay-Syntax#inline-formatting).
 
+</details>
+
 <a name="look-up"></a>
 
-## Look Up Word
+<details>
+<summary>Look Up Word</summary>
 
 Right-click any selected word and choose "Look Up" to search it on Google in your default browser. Convenient for quickly researching terms, historical context, or locations without breaking your writing flow.
 
 See also [Editor Context Menu](Workspace-and-Navigation#context-menu).
 
+</details>
+
 <a name="search-replace"></a>
 
-## Search & Replace
+<details>
+<summary>Search &amp; Replace</summary>
 
 Press <kbd>Ctrl+F</kbd> to open the Find & Replace pane on the right side of the editor. Features:
 
@@ -165,9 +200,14 @@ The pane width is adjustable — drag the left edge to resize. Press <kbd>Ctrl+F
 
 See also [Look Up Word](#look-up).
 
+</details>
+
+### Number scenes or lines
+
 <a name="scene-numbers"></a>
 
-## Scene Numbers
+<details>
+<summary>Scene Numbers</summary>
 
 The Command Palette provides two scene number commands:
 
@@ -178,10 +218,15 @@ Scene numbers display in the editor margins and as badges in the Outline Navigat
 
 See also [Scene Headings / Sluglines](Screenplay-Syntax#scene-headings) · [PDF Export](Exporting-and-Sharing#export-pdf).
 
+</details>
+
 <a name="editor-line-numbers"></a>
 
-## Editor line numbers
+<details>
+<summary>Editor line numbers</summary>
 
 Enable **Line Numbers** in **Settings → Editor**, or search for **Show Line Numbers** in the Command Palette. These numbers refer to lines in the editor. For identifiers printed beside screenplay scene headings in a PDF, use [Scene Numbers](#scene-numbers) and the [PDF export options](Exporting-and-Sharing#export-pdf).
+
+</details>
 
 [Back to wiki home](Home)

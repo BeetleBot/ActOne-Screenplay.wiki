@@ -1,29 +1,21 @@
-# Workspace and navigation
+# Find your way back to a scene
 
-Use the Activity Bar to switch tools, the Outline to jump to a scene or heading, and Timeline to inspect the shape of the draft. Search narrows the text itself.
+The writing area stays in the middle. Use the icons on the left to open a tool, and click the same icon again to close it.
 
-- [Activity Bar](#activity-bar)
-- [Outline Navigator](#outline-navigator)
-- [Go to Scene & Quick Action Prefixes](#scene-jump-palette)
-- [Timeline View & Track Navigation](#timeline-view)
-- [Sidebar Panels Overview](#sidebar-panels)
-- [Document Notepad](#notepad)
-- [Character Data](#xray-character-data)
-- [Script Statistics](#statistics-overview)
-- [X-Ray Screenplay Analyzer](#xray-analysis)
-- [To-Do Tasks](#tasks)
-- [Writing Sprint Timer](#sprint-timer)
-- [Text Parking](#parking)
-- [Markers List](#markers-list)
-- [Zen Mode (Distraction-Free)](#zen-mode)
-- [Editor Context Menu](#context-menu)
-- [Status Bar](#status-bar)
-- [Quick Settings Menu](#quick-settings)
-- [Window Size and Position](#window-state)
+1. Open **Outline** and choose a scene heading. In prose, the Outline shows your document headings.
+2. To jump without opening the Outline, press **Ctrl+K**, type `sc.` followed by part of a heading, and choose a match.
+3. When you want to see the shape of a screenplay, press **Alt+T** to open the Timeline or open **X-Ray Analysis** from the Command Palette.
+
+## Look up the details
+
+Open a topic below when you need it.
+
+### Get around the draft
 
 <a name="activity-bar"></a>
 
-## Activity Bar
+<details>
+<summary>Activity Bar</summary>
 
 The Activity Bar is the vertical tool strip on the left edge of the window. Click an icon to open that sidebar panel; click it again to collapse it. The active panel is highlighted with your theme's accent color.
 
@@ -46,9 +38,12 @@ For character data, statistics, and analysis charts, open the **X-Ray Analysis**
 
 See also [Outline Navigator](#outline-navigator) · [Sidebar Panels Overview](#sidebar-panels) · [Zen Mode (Distraction-Free)](#zen-mode) · [Quick Settings Menu](#quick-settings) · [Command Palette](Getting-Started#command-palette).
 
+</details>
+
 <a name="outline-navigator"></a>
 
-## Outline Navigator
+<details>
+<summary>Use the Outline</summary>
 
 The Outline sidebar displays your screenplay as a continuous outline tree, with indented sections, readable synopsis text, and scene colours on number badges. Features:
 
@@ -70,9 +65,12 @@ For prose documents (`.md`), the panel switches to **Table of Contents** mode li
 
 See also [Sections & Hierarchy](Screenplay-Syntax#sections) · [Synopsis Outline Notes](Screenplay-Syntax#synopsis) · [Scene Drag-and-Drop Reordering](Production-and-Structure#scene-reorder) · [Activity Bar](#activity-bar) · [Scene Highlighting (Color Coding)](Production-and-Structure#scene-highlighting) · [Storyline Tags](Production-and-Structure#storylines).
 
+</details>
+
 <a name="scene-jump-palette"></a>
 
-## Go to Scene & Quick Action Prefixes
+<details>
+<summary>Go to Scene &amp; Quick Action Prefixes</summary>
 
 Inside the Command Palette (<kbd>Ctrl+K</kbd>), use quick action prefixes to instantly jump to scenes or browse recent projects without leaving the keyboard.
 
@@ -106,9 +104,12 @@ Inside the Command Palette (<kbd>Ctrl+K</kbd>), use quick action prefixes to ins
 
 See also [Outline Navigator](#outline-navigator) · [Command Palette](Getting-Started#command-palette) · [Scene Headings / Sluglines](Screenplay-Syntax#scene-headings).
 
+</details>
+
 <a name="timeline-view"></a>
 
-## Timeline View & Track Navigation
+<details>
+<summary>Timeline View &amp; Track Navigation</summary>
 
 The **Timeline View** is an interactive, multi-track visual overview extending smoothly from the status bar. Toggle it via <kbd>Alt+T</kbd>, the Command Palette, or in Settings → Display.
  
@@ -137,9 +138,14 @@ Scenes matching your filter remain highlighted while non-matching scenes are sub
 
 See also [Outline Navigator](#outline-navigator) · [Go to Scene & Quick Action Prefixes](#scene-jump-palette) · [Command Palette](Getting-Started#command-palette).
 
+</details>
+
+### Notes and analysis
+
 <a name="sidebar-panels"></a>
 
-## Sidebar Panels Overview
+<details>
+<summary>Sidebar Panels Overview</summary>
 
 ActOne provides several sidebar panels accessible from the **Activity Bar** (vertical icon strip on the left). Click an icon to open the corresponding panel; click again to close the sidebar. Press <kbd>Ctrl+\</kbd> to toggle the sidebar or switch directly into Outline View from any open right pane.
 
@@ -162,25 +168,34 @@ Panels that require the .actone bundle are hidden for plain `.fountain` files. U
 
 See also [Activity Bar](#activity-bar) · [Outline Navigator](#outline-navigator) · [ActOne Bundle Format (.actone)](Projects-and-Backup#actone-bundle) · [X-Ray Screenplay Analyzer](#xray-analysis).
 
+</details>
+
 <a name="notepad"></a>
 
-## Document Notepad
+<details>
+<summary>Document Notepad</summary>
 
 A rich Markdown & Prose text area in the sidebar (Activity Bar → note-with-plus icon) for jotting down outline notes, beat sheets, character ideas, or draft goals. Features real-time Markdown inline preview, stepped blockquote indicator bars, and smart list indentation. Content persists inside `.actone` bundles. The Notepad tab is hidden for plain `.fountain` files — save as a bundle via <kbd>Ctrl+Shift+S</kbd> to unlock it.
 
 See also [Prose & Markdown Editing](Prose-and-Canvas#prose-markdown-editor) · [Sidebar Panels Overview](#sidebar-panels) · [ActOne Bundle Format (.actone)](Projects-and-Backup#actone-bundle).
 
+</details>
+
 <a name="xray-character-data"></a>
 
-## Character Data
+<details>
+<summary>Character Data</summary>
 
 Open **X-Ray Analysis** from the Status Bar or Command Palette, then choose **Cast**. Select a dialogue bar to see speeches, speaking scenes and the profile editor. The presence heatmap opens scene details; shared-scene matrix cells reveal scene links. **Edit profile** opens the character's description, role, gender, age, backstory, arc, color and relationships. Profiles remain saved with your project. Speaking presence is based on character cues; silent appearances are not inferred.
 
 See also [X-Ray Screenplay Analyzer](#xray-analysis) · [Character Names](Screenplay-Syntax#character-names) · [Script Statistics](#statistics-overview).
 
+</details>
+
 <a name="statistics-overview"></a>
 
-## Script Statistics
+<details>
+<summary>Script Statistics</summary>
 
 Script statistics are available in two places:
 
@@ -194,9 +209,12 @@ Resize the window to rearrange chart panels; scroll to see all charts. Chart lab
 
 See also [X-Ray Screenplay Analyzer](#xray-analysis) · [Status Bar](#status-bar) · [Sidebar Panels Overview](#sidebar-panels).
 
+</details>
+
 <a name="xray-analysis"></a>
 
-## X-Ray Screenplay Analyzer
+<details>
+<summary>Explore a screenplay with X-Ray</summary>
 
 Open **Overview** for the script summary, **Scenes** for scene-level data, **Cast** for characters, and **World** for locations, settings, and time of day.
 
@@ -213,9 +231,14 @@ Counts exclude headings, cues, parentheticals, notes and title pages. Reading es
 
 See also [Script Statistics](#statistics-overview) · [Character Data](#xray-character-data) · [Character Names](Screenplay-Syntax#character-names).
 
+</details>
+
+### Keep track of your work
+
 <a name="tasks"></a>
 
-## To-Do Tasks
+<details>
+<summary>To-Do Tasks</summary>
 
 The Tasks panel helps you track screenplay revisions, polish passes, and to-do items:
 
@@ -227,9 +250,12 @@ The Tasks panel helps you track screenplay revisions, polish passes, and to-do i
 
 See also [Sidebar Panels Overview](#sidebar-panels) · [Writing Sprint Timer](#sprint-timer).
 
+</details>
+
 <a name="sprint-timer"></a>
 
-## Writing Sprint Timer
+<details>
+<summary>Writing Sprint Timer</summary>
 
 The Sprint panel provides a focused countdown timer to motivate writing sessions:
 
@@ -246,9 +272,12 @@ The Sprint panel provides a focused countdown timer to motivate writing sessions
 
 See also [To-Do Tasks](#tasks) · [Sidebar Panels Overview](#sidebar-panels) · [Script Statistics](#statistics-overview).
 
+</details>
+
 <a name="parking"></a>
 
-## Text Parking
+<details>
+<summary>Text Parking</summary>
 
 The Parking panel works as a temporary clipboard for storing dialogue snippets, cut scenes, and stray ideas:
 
@@ -262,9 +291,12 @@ Parked text is saved automatically with your project.
 
 See also [Sidebar Panels Overview](#sidebar-panels) · [Editor Context Menu](#context-menu).
 
+</details>
+
 <a name="markers-list"></a>
 
-## Markers List
+<details>
+<summary>Markers List</summary>
 
 The Markers sidebar displays all inline `[[marker …]]` notes from your screenplay:
 
@@ -276,17 +308,25 @@ The Markers sidebar displays all inline `[[marker …]]` notes from your screenp
 
 See also [Color Markers & Notes](Production-and-Structure#notes-markers) · [Sidebar Panels Overview](#sidebar-panels).
 
+</details>
+
+### Make space to write
+
 <a name="zen-mode"></a>
 
-## Zen Mode (Distraction-Free)
+<details>
+<summary>Zen Mode (Distraction-Free)</summary>
 
 Press <kbd>Ctrl+Alt+Enter</kbd> to toggle Zen Mode. This hides all toolbars, sidebars, and status indicators, expanding the editor into a completely distraction-free full-screen writing view. Zoom shortcuts (<kbd>Ctrl+=</kbd>, <kbd>Ctrl+-</kbd>) and Search (<kbd>Ctrl+F</kbd>) remain fully functional in Zen Mode.
 
 See also [Activity Bar](#activity-bar) · [Hide Fountain Markup](Writing-and-Editing#hide-syntax) · [Typewriter Mode](Writing-and-Editing#typewriter-mode) · [Focus Mode (Line Focus)](Writing-and-Editing#focus-mode).
 
+</details>
+
 <a name="context-menu"></a>
 
-## Editor Context Menu
+<details>
+<summary>Editor Context Menu</summary>
 
 Right-click anywhere in the editor for quick access:
 
@@ -302,9 +342,12 @@ Right-click anywhere in the editor for quick access:
 
 See also [Scene Highlighting (Color Coding)](Production-and-Structure#scene-highlighting) · [Transform Case](Writing-and-Editing#transform-case) · [Text Parking](#parking) · [Color Markers & Notes](Production-and-Structure#notes-markers).
 
+</details>
+
 <a name="status-bar"></a>
 
-## Status Bar
+<details>
+<summary>Status Bar</summary>
 
 The Status Bar at the bottom of the window displays essential manuscript and project indicators:
 
@@ -324,9 +367,12 @@ The Status Bar at the bottom of the window displays essential manuscript and pro
 
 See also [Script Statistics](#statistics-overview) · [Writing Sprint Timer](#sprint-timer) · [Scripts Manager (Multi-Document Projects)](Projects-and-Backup#scripts-manager).
 
+</details>
+
 <a name="quick-settings"></a>
 
-## Quick Settings Menu
+<details>
+<summary>Quick Settings Menu</summary>
 
 The gear icon at the bottom of the Activity Bar opens the Quick Settings menu for immediate adjustments:
 
@@ -349,12 +395,17 @@ The gear icon at the bottom of the Activity Bar opens the Quick Settings menu fo
 
 See also [Activity Bar](#activity-bar) · [Settings Overview](Settings-and-Accessibility#settings-overview) · [Interface Scaling & Display DPI](Settings-and-Accessibility#interface-scale) · [Editor Zoom](Writing-and-Editing#editor-zoom) · [Theme Manager & Custom Themes](Settings-and-Accessibility#theme-manager).
 
+</details>
+
 <a name="window-state"></a>
 
-## Window Size and Position
+<details>
+<summary>Window Size and Position</summary>
 
 The desktop application remembers the main editor window's size, position, and maximized state. The previous geometry is restored when ActOne starts. This is managed by the native desktop shell and does not require a project file or account.
 
 See also [Welcome Screen](Getting-Started#welcome-screen) · [Settings Overview](Settings-and-Accessibility#settings-overview).
+
+</details>
 
 [Back to wiki home](Home)
