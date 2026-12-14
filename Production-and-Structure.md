@@ -64,7 +64,7 @@ See also [Scene Highlighting (Color Coding)](#scene-highlighting) · [Outline Na
 <details>
 <summary>Structure Templates</summary>
 
-Open the Command Palette → "Import Structure Template" to browse and insert predefined screenplay structures. 8 built-in templates:
+Choose **Templates** on the Welcome screen, or open the Command Palette and choose **Import Structure Template**. Select a template on the left to preview its numbered beats on the right. You can select a focused template with **Enter** or **Space**.
 
 1. **Three-Act Structure** (10 beats) — Classical Western filmmaking.
 2. **Save the Cat!** (15 beats) — Blake Snyder's beat sheet.
@@ -75,7 +75,7 @@ Open the Command Palette → "Import Structure Template" to browse and insert pr
 7. **Michael Hauge's 6 Stage Journey** (10 beats) — Inner + outer journey.
 8. **The Sequence Approach** (8 beats) — Frank Daniel's 8 sequences.
 
-The import modal shows a detailed preview of each beat. Choose insertion mode: **Insert at Cursor**, **Append to End**, or **Overwrite** (with confirmation). Templates insert as `## Beat` section headers and `= Description` synopsis lines.
+In an empty project, select **Create Script** to start a Fountain draft from the template. In an existing screenplay, choose **Insert at Cursor**, **Append to End**, or **Overwrite Screenplay**. Overwriting asks for confirmation. Templates use `# Beat` section headings and `= Description` synopsis lines.
 
 See also [Sections & Hierarchy](Screenplay-Syntax#sections) · [Outline Navigator](Workspace-and-Navigation#outline-navigator).
 

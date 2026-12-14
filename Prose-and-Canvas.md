@@ -29,7 +29,7 @@ After adding a PNG, JPEG, or WebP picture, choose **Keep original** to preserve 
 
 Save your project normally, or press Ctrl/Command+S. Canvas documents and their pictures are stored inside your project, so they travel together. When autosave is enabled, Canvas edits are saved with the project.
 
-Use **Save as image**, or press Ctrl/Command+P while Canvas is active, to export a picture of your board. Existing screenplay and prose projects continue to open. Saving an older project upgrades its storage format. Use the current app version for projects containing Canvas documents.
+With the board active, open the Command Palette (**Ctrl+K**) and choose **Export image**, or press **Ctrl+P** to open the image export dialog. To clear the whole board, choose **Reset the canvas** in the Command Palette and confirm. Existing screenplay and prose projects continue to open. Saving an older project upgrades its storage format. Use the current app version for projects containing Canvas documents.
 
 </details>
 

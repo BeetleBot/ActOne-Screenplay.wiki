@@ -19,7 +19,7 @@ Use your browser’s find command to search this page, or press **F1** in ActOne
 | Save | <kbd>Ctrl</kbd> + <kbd>S</kbd> |
 | Save As | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> |
 | Close Tab | <kbd>Alt</kbd> + <kbd>Q</kbd> |
-| Export PDF | <kbd>Ctrl</kbd> + <kbd>P</kbd> |
+| Export PDF, or export an image when a Canvas is active | <kbd>Ctrl</kbd> + <kbd>P</kbd> |
 | Export Script | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd> |
 | Next Tab | <kbd>Ctrl</kbd> + <kbd>Tab</kbd> |
 | Previous Tab | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> |

@@ -4,9 +4,9 @@ Open the document you want to send before exporting. You can keep editing your s
 
 1. For someone who will read your draft, press **Ctrl+P** to open PDF export. Check the preview, then save the PDF.
 2. For someone who will edit the screenplay in another app, press **Ctrl+Shift+P** and choose Fountain, Final Draft, or Fade In.
-3. For someone who needs the whole project, share the saved `.actone` file. For a board, use **Save as image** from Canvas.
+3. For someone who needs the whole project, share the saved `.actone` file. For a board, choose **Export image** in the Command Palette while the Canvas is active.
 
-Use **Export Script…** and select **Fade In (.fadein)** to generate a file for editing in Fade In. With a prose document selected, **Export Script…** offers Markdown instead. Desktop Markdown export writes embedded images to a sibling folder and links to those files from the exported text. Keep the folder next to the Markdown file when moving or sharing it. Use **Save as image** on a Canvas to share the board as a picture.
+Use **Export Script…** and select **Fade In (.fadein)** to generate a file for editing in Fade In. With a prose document selected, **Export Script…** offers Markdown instead. Desktop Markdown export writes embedded images to a sibling folder and links to those files from the exported text. Keep the folder next to the Markdown file when moving or sharing it. With a Canvas active, press **Ctrl+P** or choose **Export image** in the Command Palette to share the board as a picture.
 
 ## Look up the details
 

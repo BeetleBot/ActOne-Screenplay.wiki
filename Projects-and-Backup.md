@@ -43,6 +43,14 @@ See also [Sidebar Panels Overview](Workspace-and-Navigation#sidebar-panels) · [
 
 ### Organize and save your projects
 
+<a name="project-settings"></a>
+
+#### Edit project details and cover image
+
+With a saved `.actone` project open, press **Ctrl+K** and choose **Project Settings**. Enter a genre and logline, or add, change, or remove the project image. Choose **Compressed** for a smaller thumbnail or **High quality** for a sharper image and larger project file. Select the quality before choosing a JPEG, PNG, or WebP image. To use a new quality setting for an existing cover, select the image again.
+
+Select **Apply** to save the details while keeping Project Settings open. The details travel with the project and appear on its card in **Recent files**. [Welcome screen](Getting-Started#welcome-screen)
+
 <a name="scripts-manager"></a>
 
 <details>

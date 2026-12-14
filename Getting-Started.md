@@ -44,17 +44,18 @@ When you launch ActOne with no files open, the Welcome screen appears. From here
 
 - **New Project** — Create a new project.
 - **Open Project** — Browse for an existing `.actone` project file (or legacy `.fountain` / `.txt` file) via the file dialog.
+- **Import Script** converts an existing screenplay into an ActOne project.
 - **Templates** — Import a screenplay structure template (Three-Act, Save the Cat, Hero's Journey, etc.).
 - **Tutorials** open guided lessons for using the workspace and writing in Fountain.
-- **Recent Projects** — Quick-open recently used projects (up to 10 displayed). Click the X to remove from the list. Stored for quick access (up to 10 entries).
+- **Recent files** shows up to six entries and highlights the latest under **Continue Writing**. Project cards show the folder, last-opened time, and any saved cover image, genre, or logline.
 
 **Footer actions:**
 - **Wiki** opens the desktop manual in your browser.
 - **Discord** — Opens the ActOne Discord invite in your default browser.
-- **Quick Settings** (gear icon) — Open the settings sidebar to switch themes, adjust zoom, and more.
-- **App version** — Current build number.
+- **iyal.ink** opens the publisher's website.
+- **App version** shows the installed version and release channel.
 
-The Welcome screen also displays an inspiring rotating writing quote from famous screenwriters, and alerts you when a new update is available.
+The Welcome screen alerts you when a new update is available.
 
 See also [Creating a New Project](#new-project) · [Opening Projects](#open-file) · [Recent Files](#recent-files).
 
@@ -110,7 +111,7 @@ See also [Welcome Screen](#welcome-screen) · [Creating a New Project](#new-proj
 <details>
 <summary>Recent Files</summary>
 
-The Welcome screen shows your most recently opened files (up to 10) as clickable chips. Click one to re-open it. Hover and click the X to remove an entry from the list. Recent files are remembered across sessions (up to 10 entries), and files that have been moved or deleted are automatically cleaned up on launch.
+Select a card to reopen a recent file. The Welcome screen shows the six most recent entries. To search the recent list, open the Command Palette and type `rf.`. Use the remove button on a card to remove its entry from the list. Your project file stays on disk. [Add a cover image and project details](Projects-and-Backup#project-settings)
 
 When you reopen a saved project, ActOne returns to the document you last used, including prose documents, and restores its cursor, selection, and scroll position. Each document keeps its own position, even after working on other projects or restarting the app. This memory stays in local app storage on this computer; it is never added to the .actone bundle and does not mark your project as edited. Moving or renaming a project outside ActOne gives it a new location, so its previous position is not restored.
 
@@ -127,7 +128,7 @@ See also [Opening Projects](#open-file) · [Welcome Screen](#welcome-screen).
 
 Press <kbd>Ctrl+K</kbd> to open the Command Palette. Type to filter commands across six categories:
 
-**File:** New Project, Open Project, **Open Recent Projects**, Import Screenplay, Save Project, Save Project As, Close Active Project, Export.
+**File:** New Project, Open Project, **Open Recent Projects**, Import Screenplay, Save Project, Save Project As, Close Active Project, Export, and [Project Settings](Projects-and-Backup#project-settings) for saved ActOne projects.
 
 **Edit:** Undo, Redo, Cut, Copy, Paste, **Copy Current Scene**, Find/Search, and Enable/Disable Spellcheck. Copy Current Scene copies the Fountain text for the scene where the editor cursor is located.
 
@@ -137,7 +138,9 @@ Press <kbd>Ctrl+K</kbd> to open the Command Palette. Type to filter commands acr
 
 **Settings:** Open Settings, Open Spellcheck Settings, Set Font (Courier Prime / Courier Prime Sans), Set Paper Size (Letter / A4), Theme Manager.
 
-**Help** includes Wiki, Interactive Tutorial, About ActOne, and Report a Bug. The syntax command follows the active document and opens either the Fountain or Markdown guide.
+**Help** includes Wiki, Interactive Tutorial, About ActOne, and Report a Bug. The syntax command opens the Fountain guide for screenplays or the Markdown guide for prose. Canvas mode offers **Export image** and **Reset the canvas**, along with shared commands such as recent files and themes. [Canvas commands](Prose-and-Canvas#canvas)
+
+**About ActOne** opens a separate, resizable window with the installed version and release channel, release notes, and searchable credits. Select **Copy support details** to copy the version, release channel, operating system, and architecture for a bug report.
 
 Each command shows its keyboard shortcut when available. Navigate with arrow keys and press Enter to execute. Press Escape to close. Available even when modals are open.
 
