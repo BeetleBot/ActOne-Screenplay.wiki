@@ -138,7 +138,7 @@ Interface scaling is handled automatically by your operating system's native dis
 To scale screenplay text inside the editor canvas independently of the UI chrome, use **Editor Zoom**:
 - Press <kbd>Ctrl+=</kbd> to zoom in
 - Press <kbd>Ctrl+-</kbd> to zoom out
-- Press <kbd>Ctrl+0</kbd> to reset zoom to 100%
+- Press <kbd>Ctrl+0</kbd> to reset zoom to the 120% default
 
 You can also adjust the Editor Zoom slider in the Quick Settings menu (gear icon in the Activity Bar) or under **Settings → Editor**.
 

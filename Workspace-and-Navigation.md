@@ -378,7 +378,7 @@ The gear icon at the bottom of the Activity Bar opens the Quick Settings menu fo
 
 **View & Scale**
 - Editor Zoom slider (50%–400%).
-- "Reset Zoom" button (resets editor zoom to 100%).
+- "Reset Zoom" button (resets editor zoom to 120%).
 
 **Editor Preferences**
 - Typewriter Mode toggle.

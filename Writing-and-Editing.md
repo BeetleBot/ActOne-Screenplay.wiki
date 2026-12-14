@@ -140,7 +140,7 @@ See also [Inline Text Formatting](Screenplay-Syntax#inline-formatting) · [Searc
 <details>
 <summary>Editor Zoom</summary>
 
-Zoom the editor text from **50% to 400%** using <kbd>Ctrl+=</kbd> (zoom in), <kbd>Ctrl+-</kbd> (zoom out), and <kbd>Ctrl+0</kbd> (reset to 100%). Step size is 10%. Also adjustable via Quick Settings slider or Settings → Editor → Editor Zoom. Your preferred zoom level is saved automatically.
+Zoom the editor text from **50% to 400%** using <kbd>Ctrl+=</kbd> (zoom in), <kbd>Ctrl+-</kbd> (zoom out), and <kbd>Ctrl+0</kbd> (reset to 120%). The default is 120%, and the step size is 10%. Also adjustable via Quick Settings slider or Settings → Editor → Editor Zoom. Your preferred zoom level is saved automatically.
 
 See also [Typewriter Mode](#typewriter-mode) · [Interface Scaling & Display DPI](Settings-and-Accessibility#interface-scale).
 

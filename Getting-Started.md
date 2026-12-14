@@ -77,7 +77,7 @@ See also [Welcome Screen](#welcome-screen) · [Project Landing Pad](#landing-pad
 <details>
 <summary>Project Landing Pad</summary>
 
-When you create a new project with no documents, or delete all existing documents from a project, ActOne displays the **Project Workspace** landing pad:
+When you create a new project with no documents, or delete all existing documents from a project, ActOne displays the **Project Workspace** Landing Pad. You can save an empty project with **Ctrl+S**. It opens on the Landing Pad until you add a document.
 
 - **New Screenplay (`.fountain`)**: Create and initialize an industry-standard screenplay with automatic pagination and formatting.
 - **New Prose Document (`.md`)**: Create a Markdown document for treatments, story beat sheets, character bibles, and notes.
