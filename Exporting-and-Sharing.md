@@ -19,7 +19,9 @@ Open a topic below when you need it.
 <details>
 <summary>Export Overview</summary>
 
-Press <kbd>Ctrl+P</kbd> to open the separate **Export PDF** window with live preview. The preview opens in **Fit page** so a whole page is visible. Choose **Fit width** for larger text, or use the zoom controls. Pages appear as separate sheets with space between them. Scroll to read more pages. Settings scroll separately, with export buttons always visible. Press <kbd>Ctrl+Shift+P</kbd> (or open the Command Palette → "Export Script…") to open the compact **Export Script** window for script interchange files. Screenplays support PDF, Fountain, Final Draft FDX, and Fade In exports. Prose documents support PDF and Markdown exports. Export is fast, high-quality, and runs completely offline on your device.
+Press <kbd>Ctrl+P</kbd> to open the separate **Export PDF** window with live preview. The preview opens in **Fit page** so a whole page is visible. Choose **Fit width** for larger text, or use the zoom controls. Pages appear as separate sheets with space between them. Scroll to read more pages. Settings scroll separately, with export buttons always visible. Press <kbd>Ctrl+Shift+P</kbd> (or open the Command Palette → "Export Script…") to open the compact **Export Script** window for script interchange files. Screenplays support PDF, Fountain, Final Draft FDX, and Fade In exports. Prose documents support PDF and Markdown exports. Export is fast, high-quality, and runs completely offline on your device. For production planning, open **Breakdowns** from the Command Palette and choose **Export CSV** to save any breakdown report as a spreadsheet.
+
+When you omit a file extension in a save or export dialog, ActOne appends the default extension automatically and asks for confirmation before overwriting if a file already exists at that path.
 
 After a successful desktop export, choose **Open file** to open the exported document in its default application, **Show in folder** to reveal it in your file manager, or **Done** to return to writing. These actions appear only after a file has been saved. Canceling the save dialog leaves your export options open.
 
@@ -67,7 +69,7 @@ See also [Export Overview](#export-overview) · [Fountain Export](#export-founta
 <details>
 <summary>Fountain Export</summary>
 
-Exports a clean .fountain file with all app-specific tags stripped (`[[marker …]]`, `[[color …]]`, `[[storyline …]]`, settings block, etc.).
+Exports a clean .fountain file with all app-specific tags stripped (`[[marker …]]`, `[[color …]]`, `[[storyline …]]`, production breakdown tags such as `[[props: …]]` or `[[cast: …]]`, settings block, etc.).
 
 Scene headings, character names, shots, and transitions are automatically normalized to UPPERCASE during export to ensure standard formatting and compatibility across external screenplay applications, regardless of how they were typed in the script.
 

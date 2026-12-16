@@ -47,6 +47,7 @@ ActOne provides inline ghost text suggestions as you type:
 - On **heading lines**: suggests location names from previously used scene headings.
 - On **character lines with `(`**: suggests 29 character extensions like `(V.O.)`, `(O.S.)`, `(CONT'D)`, `(NARRATOR)`, etc.
 - On **action lines**: suggests character names if the text is ALL-CAPS.
+- Inside **`[[` notes**: on **scene headings**, suggests scene colors and `storyline `; on **other lines**, suggests `marker ` (followed by marker colors) and production breakdown categories (`cast`, `props`, `costumes`, `hair & makeup`, `extras`, `vehicles`, `animals`, `stunts`, `set design`, `camera`, `vfx`, `special effects`, `sound`, `music`, `other`).
 
 Press <kbd>Tab</kbd> to accept the ghost suggestion, or <kbd>ArrowDown</kbd> to open the full autocomplete dropdown. Toggle in Settings → Editor → Character/Scene Autocomplete.
 

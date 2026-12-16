@@ -1,5 +1,7 @@
 # Welcome to ActOne
 
+> **Wiki Status:** Updated for **ActOne 0.8.1**
+
 Open ActOne, write a scene, and save it. You can learn the rest as you need it.
 
 **New to ActOne?** Follow [your first project](First-Project). You'll write a short scene and make a PDF you can open and share.

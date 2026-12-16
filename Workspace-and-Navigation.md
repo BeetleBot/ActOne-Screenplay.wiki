@@ -306,7 +306,7 @@ The Markers sidebar displays all inline `[[marker …]]` notes from your screenp
 - Click any card to jump the editor directly to that note.
 - Keyboard navigation: <kbd>↑</kbd>/<kbd>↓</kbd> to move, <kbd>Enter</kbd> to jump.
 
-See also [Color Markers & Notes](Production-and-Structure#notes-markers) · [Sidebar Panels Overview](#sidebar-panels).
+See also [Color Markers & Notes](Production-and-Structure#notes-markers) · [Production Breakdowns](Production-and-Structure#production-breakdowns) · [Sidebar Panels Overview](#sidebar-panels).
 
 </details>
 

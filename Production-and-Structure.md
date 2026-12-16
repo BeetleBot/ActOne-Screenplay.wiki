@@ -17,11 +17,15 @@ Open a topic below when you need it.
 <details>
 <summary>Scene Highlighting (Color Coding)</summary>
 
-Right-click a scene heading and choose **Highlight Scene** → pick a color (Red, Orange, Yellow, Green, Blue, Purple, Pink) or **Clear Highlight** to remove it. Color is stored as `[[color name]]` on the scene heading line. Hex codes also work: `[[#ff0000]]`
+Right-click a scene heading and choose **Highlight Scene** → pick a color or **Clear Highlight**, or type `[[` on a scene heading line to autocomplete any color:
 
-**7 supported named colors:** red, orange, yellow, green, blue, purple, pink.
+`[[red]]` · `[[orange]]` · `[[yellow]]` · `[[green]]` · `[[blue]]` · `[[purple]]` · `[[pink]]` · `[[#ff0000]]` *(hex)*
 
-Highlighted scenes display colored scene tag text in the editor, color-tinted number badges in the Outline Navigator, and color-coded segments in the Timeline. Scene colors are also exported as color-tagged elements in FDX format. The Outline Navigator's filter popover lets you filter by scene color with count badges.
+```fountain
+INT. OFFICE - DAY [[red]]
+```
+
+Scene colors tint the heading tag in the editor, number badges in the Outline Navigator (filterable by color), and segments in the Timeline. FDX exports preserve scene colors.
 
 See also [Color Markers & Notes](#notes-markers) · [Outline Navigator](Workspace-and-Navigation#outline-navigator).
 
@@ -32,15 +36,31 @@ See also [Color Markers & Notes](#notes-markers) · [Outline Navigator](Workspac
 <details>
 <summary>Color Markers &amp; Notes</summary>
 
-Insert inline notes anywhere using double-bracket syntax: `[[marker color: description]]`
+Insert personal bookmarks and revision notes anywhere in your screenplay using double-bracket syntax: `[[marker color: description]]` (or `[[marker: description]]`, which uses `orange` by default).
 
-**Example:** `[[marker red: Fix description here]]`
+**Examples for all 11 supported marker colors:**
 
-**11 supported marker colors:** blue, brown, cyan, green, magenta, orange (default), pink, purple, red, yellow, none. Hex codes also work: `[[marker #ff6600: Note]]`
+| Color | Example |
+| :--- | :--- |
+| `blue` | `[[marker blue: Research police procedure]]` |
+| `brown` | `[[marker brown: Check continuity with Scene 4]]` |
+| `cyan` | `[[marker cyan: Confirm location name]]` |
+| `green` | `[[marker green: Great beat, keep this]]` |
+| `magenta` | `[[marker magenta: Alternate dialogue option]]` |
+| `orange` *(default)* | `[[marker orange: Add sound effects]]` |
+| `pink` | `[[marker pink: Character arc callback]]` |
+| `purple` | `[[marker purple: Needs rewrite]]` |
+| `red` | `[[marker red: Fix pacing here]]` |
+| `yellow` | `[[marker yellow: Trim this monologue]]` |
+| `none` | `[[marker none: Uncolored reminder]]` |
 
-Use the right-click menu → **Drop Marker** to insert markers without remembering syntax. View and filter all markers in the Markers sidebar (filter by text or color). Markers are visible in the editor with a colored indicator but are stripped from Fountain exports.
+Custom hex colors also work: `[[marker #ff6600: Check timing]]`
 
-See also [Markers List](Workspace-and-Navigation#markers-list).
+- **Fast insertion:** Right-click in the editor → **Drop Marker** to pick a color without typing syntax, or type `[[marker ` to trigger inline autocomplete for all colors.
+- **Finding markers:** View, search, and filter all markers by text or color in the **Markers** sidebar, jump to them from the Command Palette with `mk.`, or spot colored marker pins directly on the **Timeline**.
+- **Clean exports:** Markers are visible in the editor but are stripped from exported screenplays and PDFs.
+
+See also [Markers List](Workspace-and-Navigation#markers-list) · [Production Breakdowns](#production-breakdowns).
 
 </details>
 
@@ -49,11 +69,62 @@ See also [Markers List](Workspace-and-Navigation#markers-list).
 <details>
 <summary>Storyline Tags</summary>
 
-Tag scene headings with storyline labels using `[[storyline Label]]` syntax on a heading line. Multiple storylines are comma-separated: `[[storyline Plot A, Romance]]`
+Tag scene headings with `[[storyline Label]]` (type `[[` on a heading line to autocomplete `storyline `). Separate multiple threads with commas:
 
-Storyline labels appear as tags in the Outline Navigator for each scene. The Outline Navigator lets you filter by storyline to isolate specific narrative threads.
+```fountain
+EXT. HARBOR - NIGHT [[storyline Plot A, Romance]]
+```
+
+Storyline tags appear on scene cards in the Outline Navigator, where you can filter by storyline to isolate narrative threads.
 
 See also [Scene Highlighting (Color Coding)](#scene-highlighting) · [Outline Navigator](Workspace-and-Navigation#outline-navigator).
+
+</details>
+
+<a name="production-breakdowns"></a>
+
+<details>
+<summary>Production Breakdowns</summary>
+
+Open the Command Palette (<kbd>Ctrl+K</kbd>) and choose **Open Breakdowns…** while a screenplay is active to open the live Breakdowns window. The window updates automatically as you edit or switch screenplays.
+
+### Built-in Reports
+
+ActOne generates **Scenes**, **Cast**, **Locations**, **Interior / Exterior**, **Time of Day**, and **14 production category reports**:
+
+| Category | Example Tag |
+| :--- | :--- |
+| **Cast** *(non-speaking)* | `[[cast: Arun, Nithila]]` |
+| **Props** | `[[props: Car, Car key, Gun]]` |
+| **Costumes** | `[[costumes: Police uniform, Wedding saree]]` |
+| **Hair & Makeup** | `[[hair & makeup: Grey wig, Bruised cheek]]` |
+| **Extras** | `[[extras: 100 police, 20 common people, 10 dogs]]` |
+| **Vehicles** | `[[vehicles: Police jeep, City bus]]` |
+| **Animals** | `[[animals: Temple elephant, Stray dog]]` |
+| **Stunts** | `[[stunts: Stair fall, Motorcycle skid]]` |
+| **Set Design** | `[[set design: Police station signboard, Reception counter]]` |
+| **Camera** | `[[camera: Handheld rig, Macro lens]]` |
+| **VFX** | `[[vfx: Crowd extension, Wire removal]]` |
+| **Special Effects** | `[[special effects: Breakaway glass, Rain rig]]` |
+| **Sound** | `[[sound: Temple bell, Distant traffic]]` |
+| **Music** | `[[music: Wedding band, Radio song]]` |
+| **Other** | `[[other: Tamil sign language interpreter, Choreography rehearsal]]` |
+
+Shorthand keys: `[[prop: ...]]`, `[[costume: ...]]`, `[[makeup: ...]]`, `[[vehicle: ...]]`, `[[animal: ...]]`, `[[stunt: ...]]`, `[[setdesign: ...]]`, `[[sfx: ...]]`.
+
+### How Tagging Works
+
+- **Where to place tags:** Place tags on a scene heading or on any line inside a scene (either on their own line or inline at the end of action/dialogue):
+  ```fountain
+  INT. POLICE STATION - NIGHT [[set design: Police station signboard]]
+
+  INSPECTOR ARUN inspects the desk. [[props: Car key, Case file]]
+  ```
+- **Comma-separated items:** List multiple items in one tag with commas (`[[props: Car, Car key, Gun]]`).
+- **Autocomplete:** Type `[[` on any body line in the editor to autocomplete `cast` and all 14 production categories.
+- **Automatic Cast:** Speaking characters are added to **Cast** automatically (with extensions like `(V.O.)` stripped). Use `[[cast: ...]]` to add non-speaking characters present in the scene.
+- **Relative Time of Day:** Cues such as `CONTINUOUS`, `CONTINUOUS ACTION`, `SAME`, `SAME TIME`, `LATER`, `MOMENT LATER`, `A MOMENT LATER`, `MOMENTS LATER`, `SECONDS LATER`, `MINUTES LATER`, `SHORTLY AFTER`, `SHORTLY LATER`, and `IMMEDIATELY AFTER` resolve to the most recent explicit time of day (for example, `INT. CAFE - DAY` followed by `EXT. STREET - CONTINUOUS` groups both under `DAY`). Headings without a time or unresolved relative cues are listed as **Unspecified**.
+- **Clean exports & CSV:** Breakdown tags remain in your `.actone` project source, are ignored during pagination, and are stripped from exported screenplays. Click **Export CSV** in the Breakdowns window to save any report as `<scriptname>_<breakdownname>.csv`. Always review generated breakdowns against your screenplay for production accuracy.
 
 </details>
 

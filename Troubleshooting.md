@@ -28,9 +28,9 @@ Open **Snapshots** and use **Open as File** on the version you want to inspect. 
 ## Fix screenplay formatting or an export
 
 <details>
-<summary>A PDF import has mixed-up dialogue, headings, or line breaks</summary>
+<summary>A PDF or Word (.docx) import has mixed-up dialogue, headings, or line breaks</summary>
 
-Compare the converted text with the original PDF. Where possible, import the original Fountain, FDX, or Fade In file. Check blank lines, character cues, and page headers before working on the converted copy.
+Compare the converted text with the original PDF or Word document. Where possible, import the original Fountain, FDX, or Fade In file. Check the title page, scene headings, blank lines, character cues, dialogue, and page headers before working on the converted copy.
 
 </details>
 

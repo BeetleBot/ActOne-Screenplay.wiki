@@ -82,7 +82,7 @@ When you create a new project with no documents, or delete all existing document
 - **New Screenplay (`.fountain`)**: Create and initialize an industry-standard screenplay with automatic pagination and formatting.
 - **New Prose Document (`.md`)**: Create a Markdown document for treatments, story beat sheets, character bibles, and notes.
 - **New Canvas File** opens a board for sketches, reference images, and diagrams.
-- **Import or Structure Template**: Import existing files (`.fountain`, `.pdf`, `.fdx`, `.fadein`, `.md`) or start with a Three-Act, Hero's Journey, or Save the Cat structure template.
+- **Import or Structure Template**: Import existing files (`.fountain`, `.pdf`, `.fdx`, `.fadein`, `.docx`, `.md`, `.markdown`) or start with a Three-Act, Hero's Journey, or Save the Cat structure template.
 - **Sidebar Integration**: The sidebar automatically switches to the **Project & Scripts** pane where you can organize, reorder, or rename all documents in your project.
 
 See also [Creating a New Project](#new-project) · [Scripts Manager (Multi-Document Projects)](Projects-and-Backup#scripts-manager) · [Welcome Screen](#welcome-screen).
@@ -100,7 +100,7 @@ Existing project paths retain their original filename and extension case. Linux 
 
 When launched from the command line on Linux, ActOne accepts file paths as arguments (see the **Command Line Interface (CLI)** article for complete details). The app also listens for OS-level file-open events (e.g., double-clicking a .actone or .fountain file).
 
-Importing other screenplay formats is separate from opening an existing project. Use **Import Screenplay...** for <code>.pdf</code>, <code>.fdx</code>, <code>.fadein</code>, <code>.fountain</code>, or <code>.txt</code> files. ActOne converts the selected screenplay file into an ActOne <code>.actone</code> project.
+Importing other screenplay formats is separate from opening an existing project. Use **Import Screenplay...** for <code>.pdf</code>, <code>.fdx</code>, <code>.fadein</code>, <code>.docx</code>, <code>.fountain</code>, <code>.txt</code>, or Markdown (<code>.md</code>, <code>.markdown</code>) files. ActOne converts screenplay files into an ActOne <code>.actone</code> project and opens Markdown files as Prose documents.
 
 See also [Welcome Screen](#welcome-screen) · [Creating a New Project](#new-project) · [File Tabs](Projects-and-Backup#file-tabs) · [Recent Files](#recent-files) · [Command Line Interface (CLI)](#cli-commands).
 
@@ -132,7 +132,7 @@ Press <kbd>Ctrl+K</kbd> to open the Command Palette. Type to filter commands acr
 
 **Edit:** Undo, Redo, Cut, Copy, Paste, **Copy Current Scene**, Find/Search, and Enable/Disable Spellcheck. Copy Current Scene copies the Fountain text for the scene where the editor cursor is located.
 
-**View:** Toggle Sidebar, Switch Sidebar Tab (Outline / Notepad), Toggle Timeline View (Alt+T), Typewriter Mode, Zen Mode, Focus Mode, Zoom In / Zoom Out / Reset Editor Scale, Show/Hide Fountain Markup, Open X-Ray Analysis, Show Snapshots.
+**View:** Toggle Sidebar, Switch Sidebar Tab (Outline / Notepad), Toggle Timeline View (Alt+T), Typewriter Mode, Zen Mode, Focus Mode, Zoom In / Zoom Out / Reset Editor Scale, Show/Hide Fountain Markup, Open X-Ray Analysis, Open Breakdowns, Show Snapshots.
 
 **Format:** Edit Title Page, Import Structure Template, Renumber Scene Headings, Clear Scene Numbers.
 
@@ -159,18 +159,19 @@ Supported formats are:
 - PDF Screenplay (<code>.pdf</code>)
 - Final Draft XML (<code>.fdx</code>)
 - Fade In project files (<code>.fadein</code>)
+- Microsoft Word (<code>.docx</code>)
 - Fountain (<code>.fountain</code>)
 - Plain text (<code>.txt</code>)
-- Markdown documents (<code>.md</code>, <code>.markdown</code>)
+- Markdown documents (<code>.md</code>, <code>.markdown</code> — imported as Prose)
 
-ActOne converts the source and immediately opens it as an unsaved <code>Untitled.actone</code> project ready for editing, without interrupting you with an immediate save dialog. You can save whenever you are ready (<kbd>Ctrl+S</kbd>).
+ActOne opens the **All Supported Scripts** picker directly (with per-format filters also available), converts the source, and immediately opens it as an unsaved <code>Untitled.actone</code> project ready for editing, without interrupting you with an immediate save dialog. You can save whenever you are ready (<kbd>Ctrl+S</kbd>).
 
 ### Drag-and-Drop
 You can drag and drop any supported file directly into ActOne:
 - **Dropping into the main window**: Opens the file as a new <code>Untitled.actone</code> project.
 - **Dropping into the Project & Scripts pane**: Adds the file directly into your current project as an additional script (or prose document for Markdown).
 
-*Note: When importing PDFs, a brief notice will remind you to review formatting, as PDF exports from different screenwriting programs vary widely.*
+*Note: When importing PDF or Microsoft Word (`.docx`) files, a brief notice will remind you to review the title page, scene headings, character cues, and dialogue, as formatting varies across applications.*
 
 See also [Opening Projects](#open-file) · [Creating a New Project](#new-project) · [ActOne Bundle Format (.actone)](Projects-and-Backup#actone-bundle).
 
@@ -204,14 +205,9 @@ ActOne can be launched directly from the terminal on **Linux**.
 ### Basic Usage
 ```bash
 actone [file_path]
-
-# Linux (AppImage standalone)
-./ActOne-Screenplay-x86_64.AppImage [file_path]
 ```
 
 When launched without arguments, ActOne displays the Welcome screen.
-
-For an AppImage download, allow the file to run as a program in your file manager's Permissions settings before opening it. If it closes immediately, run it from a terminal and include the error message when reporting the problem.
 
 ### Supported File Arguments
 Passing a file path opens or imports the document directly:
@@ -223,6 +219,7 @@ Passing a file path opens or imports the document directly:
 
 - **Instant Imports**:
   - `actone draft.pdf` — Automatically converts the PDF screenplay and opens it as a project ready for editing.
+  - `actone draft.docx` — Converts a Microsoft Word screenplay into an unsaved project.
   - `actone draft.fdx` — Converts Final Draft XML into an unsaved project.
   - `actone draft.fadein` — Converts Fade In project files into an unsaved project.
   - `actone treatment.md` — Converts Markdown as a prose document in an unsaved project.

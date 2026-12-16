@@ -118,7 +118,7 @@ See also [Scripts Manager (Multi-Document Projects)](#scripts-manager) · [Sideb
 
 <kbd>Ctrl+S</kbd> saves the active project. For .actone projects, this saves all documents, notes, tasks, and settings. For plain .fountain files, it writes the Fountain text directly.
 
-<kbd>Ctrl+Shift+S</kbd> opens Save Project As, allowing you to save as .actone (recommended for all features) or .fountain.
+<kbd>Ctrl+Shift+S</kbd> opens Save Project As, allowing you to save as .actone (recommended for all features) or .fountain. If you omit an extension, ActOne adds it automatically and asks for confirmation before replacing an existing file at that path.
 
 You can keep writing while a save finishes. Changes made during that save remain marked as unsaved until the next successful save. If a save fails, your previous project file is preserved.
 
