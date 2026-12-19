@@ -27,4 +27,4 @@
 - [Contributing](Contributing)
 
 ---
-*Updated for **ActOne 0.8.1***
+*Updated for **ActOne 0.8.2***

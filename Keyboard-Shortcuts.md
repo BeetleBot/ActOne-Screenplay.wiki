@@ -41,6 +41,10 @@ Use your browser’s find command to search this page, or press **F1** in ActOne
 
 | Action | Shortcut |
 |--------|----------|
+| Preview: Zoom (Eye button) | <kbd>Ctrl</kbd> + <kbd>Scroll</kbd> |
+| Preview: Fit Width | <kbd>Ctrl</kbd> + <kbd>2</kbd> |
+| Preview: Scroll Down / Up | <kbd>Page Down</kbd> / <kbd>Page Up</kbd> |
+| Preview: First / Last Page | <kbd>Home</kbd> / <kbd>End</kbd> |
 | Previous Scene | <kbd>Alt</kbd> + <kbd>↑</kbd> |
 | Next Scene | <kbd>Alt</kbd> + <kbd>↓</kbd> |
 | Quick Guide | <kbd>F1</kbd> |

@@ -63,53 +63,174 @@ See also [Theme Manager & Custom Themes](#theme-manager) · [Auto-Save](#auto-sa
 <details>
 <summary>Theme Manager &amp; Custom Themes</summary>
 
-ActOne ships with **17 built-in themes** organized into sections, with per-family adaptive variants. Each section has a shared design language:
+ActOne ships with **15 built-in themes** organized into four sections:
 
 | Section | Theme | Mode | Description |
 |---------|-------|------|-------------|
-| CLASSIC | Adaptive | Auto | Classic Light/Dark by system preference |
+| AUTO | Classic Auto | Auto | Classic Light/Dark by system preference |
+| AUTO | Pitch Auto | Auto | Pitch Light/Dark by system preference |
+| AUTO | Live Theme | Live | Syncs with Windows Accent, Matugen, Pywal, or an external `.actheme` file |
 | CLASSIC | Classic Light | Light | Clean light theme |
 | CLASSIC | Classic Dark | Dark | Clean dark theme |
-| CATPPUCCIN | Catppuccin Adaptive | Auto | Catppuccin Latte/Mocha by system preference |
-| CATPPUCCIN | Catppuccin Latte | Light | Soft light with purple accents |
-| CATPPUCCIN | Catppuccin Mocha | Dark | Rich dark with purple accents |
-| PITCH | Pitch Adaptive | Auto | Pitch Light/Dark by system preference |
-| PITCH | Pitch Light | Light | Pure white e-ink style |
-| PITCH | Pitch Dark | Dark | Pure black background with grey tones |
-| PASTEL | Sunrise | Light | Warm cream with coral accents |
-| PASTEL | Sunset | Dark | Deep warm brown with coral accents |
-| PASTEL | Mint | Light | Pale mint with green accents |
-| PASTEL | Forest | Dark | Deep forest green with green accents |
-| PASTEL | Rose | Light | Soft blush with rose accents |
-| PASTEL | Berry | Dark | Deep berry with rose accents |
-| PASTEL | Ocean | Dark | Deep teal blue |
-| PASTEL | Honey | Light | Warm golden cream |
-| PASTEL | Plum | Dark | Dark plum purple |
-| PASTEL | Sky | Light | Light pastel blue |
-| PASTEL | Slate | Dark | Dark blue-grey |
+| CLASSIC | Pitch Light | Light | Pure white e-ink style |
+| CLASSIC | Pitch Dark | Dark | Pure black background with grey tones |
+| EDITORIAL | Parchment | Light | Warm paper with literary tones |
+| EDITORIAL | Sage | Light | Soft botanical green |
+| EDITORIAL | Porcelain | Light | Crisp, cool light surface |
+| EDITORIAL | Espresso | Dark | Deep warm coffee tones |
+| EDITORIAL | Midnight | Dark | Deep indigo night palette |
+| EDITORIAL | Noir | Dark | High-contrast dark ink |
+| SOLARIZED | Solarized Light | Light | Classic warm cream Solarized |
+| SOLARIZED | Solarized Dark | Dark | Classic deep teal Solarized |
 
-**Adaptive** variants automatically switch between their family's light and dark themes based on your system's appearance setting (<code>prefers-color-scheme</code>). Each family (Classic, Catppuccin, Pitch) has its own adaptive option. The transition happens instantly — no refresh needed.
+**Auto** variants automatically follow your system appearance (`Classic Auto`, `Pitch Auto`) or your live wallpaper/system palette ([Live Theme](#live-theme)).
 
-Quick-switch between any theme from the **Quick Settings** menu (gear icon in the Activity Bar) — a theme grid with 2×2 color cubes organized by section. The active theme is highlighted with a primary-colored border.
+Quick-switch between any theme from the **Welcome screen** Theme dropdown or the **Quick Settings** menu (gear icon in the Activity Bar) using unified **Theme Swatches**. Live Theme is identified by its multicolour spectrum swatch with a sparkle symbol.
 
-**Create your own themes** via Quick Settings → "Manage Themes…". Each named preset shows a small palette preview of its interface, paper and accent colours. Choose one, then adjust just **Interface**, **Accent**, and **Writing paper**. Labels and writing text automatically adapt to their own background, so you can pair a dark interface with light paper. Buttons, fields, borders and selections follow your palette. Checkmarks, selected controls and secondary labels automatically adapt for readability, even with a vivid interface colour. The timeline sits above the status bar and shares its background, with contrasting lines and labels. Scene pills use dark gray in light themes and light gray in dark themes. Assigned scene colors appear when enabled, with contrasting scene numbers. Status-bar text and icons adapt to the same background to stay readable. Use **Choose my own text colours** if you want to override UI or writing text; **Use automatic text colours** restores automatic choices. Reset buttons sit beside each colour field. Name your theme and Save.
+**Create your own themes** via Quick Settings → **Manage Themes…**. The Theme Manager opens in a resizable window (`1000 × 700`) with your theme library and editor on the left and a live preview on the right:
 
-The window opens at a comfortable size and can be resized. The preview has **Workspace**, **Prose & notes**, and **UI elements** tabs with sample content and real controls. Draft edits stay in the preview until saved. Select a saved theme to apply it across windows. Existing themes and .actheme files still work.
-
-**17 built-in themes** are available as clickable starting points in the creation form. Custom themes appear under a "CUSTOM" section in the Theme Manager.
+- **Three-Seed Palette Compiler:** Pick a named palette preset as a starting point, then adjust just **Interface**, **Accent**, and **Writing paper**. Supporting colors (borders, fields, selections, buttons, muted labels, timeline, and status bar) are derived automatically.
+- **Automatic Contrast:** UI text, writing ink, button text, and selection text are calculated independently to maintain at least **4.5:1 contrast** against their backgrounds, so you can pair a dark interface with light paper (or vice versa).
+- **Optional Text Overrides:** Toggle **Choose my own text colours** to override UI or writing ink manually, or **Use automatic text colours** to restore automatic contrast. Reset buttons sit beside each color field.
+- **Live Preview Tabs:** Switch between **Workspace**, **Prose & notes**, and **UI elements** to test sample content and real controls before saving. Draft edits stay in the preview until you click Save/Update.
+- **Portable `.actheme` Files:** Import and export custom `.actheme` JSON files. Existing themes and legacy `.actheme` files remain supported.
 
 ---
 
-### Warm Craft Aesthetic
+### ActOne Motion &amp; Warm Craft Aesthetic
 
-ActOne is crafted with a warm, tactile, literary aesthetic designed to keep you focused and inspired:
+ActOne pairs its Warm Craft surface design with **ActOne Motion** — restrained, responsive transitions across side panes, Timeline, Zen Mode, dialogs, menus, Theme Manager, and the Welcome screen. If your operating system has **Reduce Motion** enabled, ActOne automatically honors it across all surfaces.
 
-- **Harmonious Visuals**: Clean cards, floating panels, and modern controls keep your workspace organized and clutter-free.
-- **Comfortable Contrast**: Carefully calibrated light and dark themes reduce eye strain during long writing sessions.
-- **Adaptive Lighting**: Automatically matches your system appearance or allows instant switching to suit your writing environment.
-- **Distraction-Free Focus**: Thoughtful design elements guide your attention directly to your script and story structure.
+See also [Live Theme (Matugen, Pywal &amp; Windows Accent)](#live-theme) · [Settings Overview](#settings-overview) · [Font &amp; Paper Settings](#font-paper).
 
-See also [Settings Overview](#settings-overview) · [Font & Paper Settings](#font-paper).
+</details>
+
+<a name="live-theme"></a>
+
+<details>
+<summary>Live Theme (Matugen, Pywal &amp; Windows Accent)</summary>
+
+**Live Theme** dynamically updates ActOne’s workspace colors whenever your desktop wallpaper, system accent, or external palette file changes—across all open ActOne windows, with no restart required.
+
+Look for the **multicolour spectrum swatch with a sparkle symbol** in the Welcome screen Theme dropdown, Quick Settings, or Theme Manager.
+
+### 1. Enable Live Theme
+
+1. Select **Auto → Live Theme** from the Welcome screen **Theme** dropdown, **Quick Settings**, or **Theme Manager**.
+2. Open **Theme Manager** (Quick Settings → **Manage Themes…**).
+3. Above the preview on the right, choose your **colour source** (**Windows Accent**, **External file**, or **Pywal / Pywal16**).
+4. Choose how much of ActOne follows the live source:
+   - **Entire workspace** — Updates the interface, writing paper, and accent colors.
+   - **Interface only** — Updates the interface and accent while keeping your previous theme’s writing paper and writing ink.
+   - **Accent only** — Updates only the accent color while keeping your previous theme’s interface, paper, and ink.
+
+**Status &amp; Controls:** Theme Manager shows whether your source is **Connected**, **Waiting**, or **Invalid**. Use **Reload** to request an immediate read, **Open theme folder** to open the external palette directory, or **Integration guide** to view setup snippets inside the app. If a watched file is temporarily missing or malformed, ActOne keeps the last valid palette until the next successful write.
+
+---
+
+### 2. Windows Accent (Default on Windows)
+
+Live Theme defaults to **Windows Accent** on Windows (and remembers your choice if you switch sources).
+
+1. Select **Auto → Live Theme** and ensure **Windows Accent** is chosen in Theme Manager.
+2. Open **Windows Settings → Personalization → Colors**.
+3. Choose Light or Dark mode and either pick a manual accent color or enable **Automatic** accent color from your desktop background.
+4. ActOne listens for Windows color changes (with periodic fallback checks) and updates all open windows automatically. The interface is subtly tinted by your accent color.
+5. *Tip:* Choose **Interface only** if you want Windows to theme the app chrome while keeping a classic light or dark writing paper, or **Accent only** to keep both your preferred interface and paper.
+
+---
+
+### 3. Matugen (Default on Linux — External File)
+
+On Linux, Live Theme defaults to **External file**, which works seamlessly with [Matugen](https://github.com/InioX/matugen).
+
+#### Step 1: Select External file in ActOne
+1. Select **Auto → Live Theme**.
+2. Open **Theme Manager** and choose **External file** as the colour source.
+   - ActOne creates a starter `live.actheme` file automatically if one does not exist yet:
+     - **Linux:** `~/.config/actone/live.actheme`
+     - **Windows:** `%APPDATA%/actone/live.actheme`
+
+#### Step 2: Create the Matugen template
+Create `~/.config/matugen/templates/actone.actheme` (on Windows, place it in your Matugen configuration directory):
+
+```json
+{
+  "version": 1,
+  "name": "Matugen",
+  "colors": {
+    "interface": "{{colors.surface_container.default.hex}}",
+    "paper": "{{colors.surface.default.hex}}",
+    "accent": "{{colors.primary.default.hex}}"
+  }
+}
+```
+
+#### Step 3: Register the template in Matugen’s `config.toml`
+On **Linux**, add:
+
+```toml
+[templates.actone]
+input_path = "~/.config/matugen/templates/actone.actheme"
+output_path = "~/.config/actone/live.actheme"
+```
+
+On **Windows**, use absolute paths to your template and your expanded `%APPDATA%/actone/live.actheme` path (for example `C:/Users/<you>/AppData/Roaming/actone/live.actheme`). Use forward slashes `/` or escaped backslashes `\\` in TOML paths.
+
+#### Step 4: Generate a palette from your wallpaper
+Run Matugen whenever your wallpaper changes:
+
+```bash
+matugen image ~/Pictures/wallpaper.jpg
+```
+
+ActOne watches the palette directory natively, debounces file events, handles atomic file replacements, and refreshes all open windows automatically after each write.
+
+---
+
+### 4. Pywal &amp; Pywal16
+
+ActOne natively reads Pywal and Pywal16 color output without requiring any Pywal hook scripts.
+
+1. Select **Auto → Live Theme**.
+2. Open **Theme Manager** and choose **Pywal / Pywal16** as the colour source.
+3. Run Pywal as usual:
+   ```bash
+   wal -i ~/Pictures/wallpaper.jpg
+   ```
+4. ActOne automatically watches `$XDG_CACHE_HOME/wal/colors.json`, falling back to `~/.cache/wal/colors.json`.
+   - **Custom cache location:** If you store Pywal’s cache in a non-standard directory, enter the absolute path to `colors.json` in Theme Manager.
+5. **Color mapping:** Pywal’s `background` maps to ActOne’s interface (with a subtly separated writing paper), and `color4` maps to the accent color. Foreground text colors are calculated automatically by ActOne’s palette compiler for 4.5:1 contrast.
+
+---
+
+### 5. Custom External Scripts (`.actheme` Schema)
+
+Any wallpaper daemon, script, or theme switcher can drive Live Theme by writing a JSON file to:
+- **Linux:** `~/.config/actone/live.actheme`
+- **Windows:** `%APPDATA%/actone/live.actheme`
+
+#### Required JSON Format (`version: 1`)
+
+```json
+{
+  "version": 1,
+  "name": "Live Theme",
+  "colors": {
+    "interface": "#1c1b1f",
+    "paper": "#242328",
+    "accent": "#d0bcff"
+  }
+}
+```
+
+You can also include optional foreground overrides inside `colors` if you don't want automatic contrast calculation:
+- `"text"`: Hex color for UI text.
+- `"editorText"`: Hex color for writing text on the paper.
+
+Write the file atomically (or save directly) and ActOne will hot-reload all open windows. Selecting any non-Live theme stops watching the external source.
+
+See also [Theme Manager &amp; Custom Themes](#theme-manager) · [Settings Overview](#settings-overview).
 
 </details>
 

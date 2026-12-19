@@ -43,19 +43,19 @@ The scene list is on the left and the screenplay stays open beside it.
 
 ## 4. Make a PDF
 
-1. Keep your screenplay open and press **Ctrl+P**.
+1. Keep your screenplay open and press **Ctrl+P**. ActOne opens the PDF Preview alongside the **Preview Options** pane on the right.
 2. Review the page in the preview. Choose **Fit page** to see the whole sheet or **Fit width** to make the text easier to read. If your draft has a title page, you can choose whether to include it.
 3. Save the PDF, then choose **Open file** to see the copy you can share. Keep the saved `.actone` project handy for edits.
 
 <details>
 <summary>See the PDF preview in ActOne</summary>
 
-![ActOne PDF export window with settings on the left and the preview on the right](images/pdf-preview.webp)
+![ActOne PDF preview with pages and export options](images/pdf-preview.webp)
 
-Export settings are on the left. The preview shows the page on the right.
+Preview pages appear in the workspace with export options in the right-hand pane.
 
 </details>
 
-You've saved a project and made a reading copy. If you want to keep going, open **Project** on the left and use the add button to create a treatment or planning board. If someone needs an editable script, press **Ctrl+Shift+P** to export to Fountain, Final Draft, or Fade In. [Prose and Canvas](Prose-and-Canvas) · [More export options](Exporting-and-Sharing)
+You've saved a project and made a reading copy. If you want to keep going, open **Project** on the left and use the add button to create a treatment or planning board. If someone needs an editable script, press **Ctrl+Shift+P** to export to Fountain, Final Draft, Fade In, or Scrite. [Prose and Canvas](Prose-and-Canvas) · [More export options](Exporting-and-Sharing)
 
 [Back to wiki home](Home)

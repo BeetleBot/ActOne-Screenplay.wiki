@@ -49,9 +49,12 @@ When you launch ActOne with no files open, the Welcome screen appears. From here
 - **Tutorials** open guided lessons for using the workspace and writing in Fountain.
 - **Recent files** shows up to six entries and highlights the latest under **Continue Writing**. Project cards show the folder, last-opened time, and any saved cover image, genre, or logline.
 
-**Footer actions:**
+**Header & footer actions:**
+- **Theme** dropdown lets you switch themes (including **Live Theme**) directly from the Welcome screen.
+- **Settings** opens ActOne's Settings window.
 - **Wiki** opens the desktop manual in your browser.
 - **Discord** — Opens the ActOne Discord invite in your default browser.
+- **Support Us** links to ways you can support ActOne's development.
 - **iyal.ink** opens the publisher's website.
 - **App version** shows the installed version and release channel.
 
@@ -82,7 +85,7 @@ When you create a new project with no documents, or delete all existing document
 - **New Screenplay (`.fountain`)**: Create and initialize an industry-standard screenplay with automatic pagination and formatting.
 - **New Prose Document (`.md`)**: Create a Markdown document for treatments, story beat sheets, character bibles, and notes.
 - **New Canvas File** opens a board for sketches, reference images, and diagrams.
-- **Import or Structure Template**: Import existing files (`.fountain`, `.pdf`, `.fdx`, `.fadein`, `.docx`, `.md`, `.markdown`) or start with a Three-Act, Hero's Journey, or Save the Cat structure template.
+- **Import or Structure Template**: Import existing files (`.fountain`, `.pdf`, `.fdx`, `.fadein`, `.scrite`, `.docx`, `.md`, `.markdown`) or start with a Three-Act, Hero's Journey, or Save the Cat structure template.
 - **Sidebar Integration**: The sidebar automatically switches to the **Project & Scripts** pane where you can organize, reorder, or rename all documents in your project.
 
 See also [Creating a New Project](#new-project) · [Scripts Manager (Multi-Document Projects)](Projects-and-Backup#scripts-manager) · [Welcome Screen](#welcome-screen).
@@ -159,6 +162,7 @@ Supported formats are:
 - PDF Screenplay (<code>.pdf</code>)
 - Final Draft XML (<code>.fdx</code>)
 - Fade In project files (<code>.fadein</code>)
+- Scrite archives (<code>.scrite</code>)
 - Microsoft Word (<code>.docx</code>)
 - Fountain (<code>.fountain</code>)
 - Plain text (<code>.txt</code>)
@@ -171,7 +175,7 @@ You can drag and drop any supported file directly into ActOne:
 - **Dropping into the main window**: Opens the file as a new <code>Untitled.actone</code> project.
 - **Dropping into the Project & Scripts pane**: Adds the file directly into your current project as an additional script (or prose document for Markdown).
 
-*Note: When importing PDF or Microsoft Word (`.docx`) files, a brief notice will remind you to review the title page, scene headings, character cues, and dialogue, as formatting varies across applications.*
+*Note: When importing PDF or Microsoft Word (`.docx`) files, a brief notice will remind you to review the title page, scene headings, character cues, and dialogue, as formatting varies across applications. When importing Scrite (`.scrite`) files, ActOne imports title page metadata, ActBreak, Episode Break, synopses, scene headings, action, characters, parentheticals, dialogue, shots, and transitions; Scrite-specific features such as the structure canvas, notes, attachments, and character relationships are not imported.*
 
 See also [Opening Projects](#open-file) · [Creating a New Project](#new-project) · [ActOne Bundle Format (.actone)](Projects-and-Backup#actone-bundle).
 
